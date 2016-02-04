@@ -54,7 +54,7 @@ Tunnistetut asiakasprofiilit
 ![](https://www.lucidchart.com/publicSegments/view/5f57669a-6004-4d08-9c6c-4018d24cc841/image.png)
 
 ### Pet Capsule-videopuhelu (Puhelun muodostaminen, puhelu ja purku)
-![](https://www.lucidchart.com/publicSegments/view/35294cfe-500a-47c3-b557-d0fd326ea137/image.png)
+![](https://www.lucidchart.com/publicSegments/view/ab346f74-2197-4f85-94ff-24d42cbac8f0/image.png)
 
 ### Pet Capsule-lisälaitteen ohjaus (Miten tapahtuu lisälaitteen ohjaus)
 ![](https://www.lucidchart.com/publicSegments/view/6d7a863f-68ff-4a1b-8077-2956a286d0fc/image.png)
