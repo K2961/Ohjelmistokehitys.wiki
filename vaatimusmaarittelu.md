@@ -80,17 +80,13 @@ Tunnistetut asiakasprofiilit
 ### Tärkeimmät käyttötapaukset kuvana
 ![](https://www.lucidchart.com/publicSegments/view/e6e5fe78-4ed3-4008-a68b-2852110b3844/image.png)
 
-### Käyttötapaus 1
-
-
-### Käyttötapaus 2
-
-
-### Käyttötapaus 3
-
-
-### Käyttötapaus 4
-
+### Käyttötapaukset
+* [Käyttötapaus 1.1](https://github.com/K2961/Ohjelmistokehitys/wiki/UseCase1.1)
+* [Käyttötapaus 1.2](https://github.com/K2961/Ohjelmistokehitys/wiki/UseCase1.2)
+* [Käyttötapaus 1.3](https://github.com/K2961/Ohjelmistokehitys/wiki/UseCase1.3)
+* [Käyttötapaus 2.1](https://github.com/K2961/Ohjelmistokehitys/wiki/UseCase2.1)
+* [Käyttötapaus 2.2](https://github.com/K2961/Ohjelmistokehitys/wiki/UseCase2.2)
+* [Käyttötapaus 2.3](https://github.com/K2961/Ohjelmistokehitys/wiki/UseCase2.3)
 
 ## Riskit  (Risks)
 
