@@ -1,25 +1,8 @@
+## KÄYTTÖTAPAUS VERKON TIETOJEN SYÖTTÖ
 
-Käyttötapauskuvaus-pohja
+Yleiskuvaus	Käyttäjä antaa langattoman verkon tiedot järjestelmälle palveluun yhdistämistä varten. 
 
-# Lähde
-
-Tämä wiki-dokumentin runko pohjautuu seuraavaan lähteeseen. 
-
-http://www.jhs-suositukset.fi/web/guest/jhs/recommendations/173
-
-Kiitokset alkuperäisen tekijöille!
-
-
-## KÄYTTÖTAPAUKSEN NIMI esim. Asiakastietojen muutos
-
-Yleiskuvaus	Kuvataan lyhyesti mikä on käyttötapauksen tarkoitus/ tehtävä. 
-Esim. Käyttäjä lisää, muuttaa tai poistaa tietoja
-
-## Kuva
-
-![](https://upload.wikimedia.org/wikipedia/commons/thumb/9/9d/Edit_an_article.svg/261px-Edit_an_article.svg.png)
-
-Alkuperäinen lähde: wikipedia.org
+![](https://www.lucidchart.com/publicSegments/view/5c3c4b6c-2a40-4ca7-bf76-e5aaf48f429a/image.png)
 
 ###Laatija	Kirjataan laatijan nimi.
 
