@@ -25,6 +25,7 @@ Alkuperäinen lähde: wikipedia.org
 ### Käyttötapauksen kuvaus
 * Käyttäjä ja lemmikki tuijottavat toisiaan
 * Käyttäjä puhuu
+* Käyttäjä voi siirtyä lisälaitteiden ohjaus-tilaan
 
 ### Poikkeukset
 * P1 Yhteys katkeaa
