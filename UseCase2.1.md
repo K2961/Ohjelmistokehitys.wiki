@@ -31,7 +31,7 @@ Alkuperäinen lähde: wikipedia.org
 
 ### Poikkeukset
 * P1 Yhteyttä ei voida muodostaa
-* P2 Yhteys katkeaa kesken puhelun
+* P2 Yhteys katkeaa
 
 ### Lopputulos	
 Puhelu alkaa.
