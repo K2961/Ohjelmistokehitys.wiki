@@ -1,24 +1,11 @@
-# Dokumentista
-
-Tämä dokumentti on "elävä"-dokumentti, joka päivittyy jatkuvasti. Se on karkea vaatimusmäärittelydokumentin runko, jota voi käyttää projektien vaatimusmäärittelyn pohjana. Rakennetta saa ja pitää muokata! Tavoitteena on luoda dokumentti, joka yhdistää palvelumuotoilun ja ohjelmistosuunnittelun saumattomasti yhteen. Tekijä ei ota mitään vastuuta dokumentin sisällöstä.
-
-tv:NarsuMan
-
-
-
-## XXXXXX-palvelun/ohjelmiston vaatimusmäärittely
-
-Dokumentin versionumero X.Y
+## PetCapsule-palvelun/ohjelmiston vaatimusmäärittely
+Dokumentin versionumero 0.1
 
 ### Materiaalin luokittelu
-
-Salattu/Julkinen
+Julkinen
 
 ### Oikeudet
-
-Kuka omistaa dokumentin?
-
-
+Oikeudet omistaa PetCapsule OY
 
 ## Sisältö
 
@@ -38,14 +25,15 @@ Sisällysluettelo ?
   * Asiakastarina
 
 ### Tilaaja
-
+narsuman/PetCapsule OY
   * Kuka on tilaaja, yhteistiedot ?
   * Jos tiedot on projektisuunnitelmassa, niin linkit tänne!
 
 ### Toimittaja
-
-  * Kuka on toimittaja, yhteistiedot ?
-  * Jos tiedot on projektisuunnitelmassa, niin linkit tänne!
+Ryhmä K4
+* [K2961](https://github.com/K2961)
+* [karppa1](https://github.com/karppa1)
+* [VilRan](https://github.com/VilRan)
 
 ### Aikataulu
 
