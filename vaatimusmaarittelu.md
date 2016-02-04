@@ -78,6 +78,7 @@ Tunnistetut asiakasprofiilit
 
 
 ### Tärkeimmät käyttötapaukset kuvana
+![](https://www.lucidchart.com/publicSegments/view/e6e5fe78-4ed3-4008-a68b-2852110b3844/image.png)
 
 ### Käyttötapaus 1
 
