@@ -30,7 +30,9 @@ Alkuperäinen lähde: wikipedia.org
 * 5 Puhelu alkaa
 
 ### Poikkeukset
-	
+* P1 Yhteyttä ei voida muodostaa
+* P2 Yhteys katkeaa kesken puhelun
+
 ### Lopputulos	
 Puhelu alkaa.
 
