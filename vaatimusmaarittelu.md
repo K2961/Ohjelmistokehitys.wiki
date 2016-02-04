@@ -28,7 +28,7 @@ Ryhmä K4
 
 ### Sidosryhmät (Stakeholders)
 
-![](https://www.lucidchart.com/publicSegments/view/1e916269-2274-4782-85a1-8cab4d39303a/image.png)
+![](https://www.lucidchart.com/publicSegments/view/fb5442ff-119b-459e-8c79-5715122f4a71/image.png)
 
 Sidosryhmät
 
