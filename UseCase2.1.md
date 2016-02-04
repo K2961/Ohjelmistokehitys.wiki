@@ -32,6 +32,7 @@ Alkuperäinen lähde: wikipedia.org
 ### Poikkeukset
 * P1 Yhteyttä ei voida muodostaa
 * P2 Yhteys katkeaa
+* P3 Laitteesta loppuu virta
 
 ### Lopputulos	
 Puhelu alkaa.
