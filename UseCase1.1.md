@@ -1,10 +1,10 @@
-## KÄYTTÖTAPAUS VERKON TIETOJEN SYÖTTÖ
+## KÄYTTÖTAPAUS: Verkon tietojen syöttö 
 
 Käyttäjä antaa langattoman verkon tiedot järjestelmälle palveluun yhdistämistä varten. 
 
 ![](https://www.lucidchart.com/publicSegments/view/5c3c4b6c-2a40-4ca7-bf76-e5aaf48f429a/image.png)
 
-###Laatija	karppa1.
+###Laatija: karppa1.
 
   * 4.2.2016 / versio 1.0.
   * PetCapsule-yksikön käyttöönotto.
