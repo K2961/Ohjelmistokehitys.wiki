@@ -1,74 +1,37 @@
+## KÄYTTÖTAPAUS: Testauksen käynnistys
 
-Käyttötapauskuvaus-pohja
+Käyttäjä käynnistää järjestelmän testaustoiminnon, jolla selvitetään PetCapsule-yksikön lisä- ja valvontalaitteiden toimivuus. 
 
-# Lähde
+![](https://www.lucidchart.com/publicSegments/view/5c3c4b6c-2a40-4ca7-bf76-e5aaf48f429a/image.png)
 
-Tämä wiki-dokumentin runko pohjautuu seuraavaan lähteeseen. 
+###Laatija: karppa1.
 
-http://www.jhs-suositukset.fi/web/guest/jhs/recommendations/173
-
-Kiitokset alkuperäisen tekijöille!
-
-
-## KÄYTTÖTAPAUKSEN NIMI esim. Asiakastietojen muutos
-
-Yleiskuvaus	Kuvataan lyhyesti mikä on käyttötapauksen tarkoitus/ tehtävä. 
-Esim. Käyttäjä lisää, muuttaa tai poistaa tietoja
-
-## Kuva
-
-![](https://upload.wikimedia.org/wikipedia/commons/thumb/9/9d/Edit_an_article.svg/261px-Edit_an_article.svg.png)
-
-Alkuperäinen lähde: wikipedia.org
-
-###Laatija	Kirjataan laatijan nimi.
-
-  * Päiväys / Versio	Kirjataan laatimispäivä ja versio.
-  * Prosessi	Kuvataan mihin prosessiin käyttötapaus kuuluu.
-  * Esim. Asiakastietojen käsittelyprosessi.
+  * 5.2.2016 / versio 1.0.
+  * PetCapsule-yksikön käyttöönotto.
 	
-### Käyttäjäroolit	Kuvataan käyttötapauksen käyttäjäroolit	Roolin oikeudet
+### Käyttäjäroolit 
 
-  * rooli 1	esim. käsittelijä	Luku- ja kirjoitusoikeudet
-  * rooli 2	esim. toinen järjestelmä	Luku- ja kirjoitusoikeudet
-  * rooli 3	esim. pääkäyttäjä	Kaikki oikeudet
+  * Persoona 1:	Käyttäjä
 
 ### Esitiedot/ehdot	
 
-  * Kuvataan käyttötapauksen esiehdot, kuten esim. mitä järjestelmä tietää, mitä tietoja järjestelmä tarvitsee, mitä pitää olla tehtynä, mitä käyttötapaus olettaa, missä tilassa järjestelmä on, jotta käyttötapaus voidaan suorittaa. 	
-  * Esim. Käsittelijä on kirjautunut järjestelmään omilla tunnuksillaan. Käsittelijä on syöttänyt asiakasnumeron järjestelmään. Järjestelmä on hakenut asiakkaan tiedot asiakastietokannasta ja avannut ne käsittelijälle.
+  * Käyttäjä on käynnistänyt järjestelmän ja yhteys verkkopalveluun on muodostettu. 
 
 ### Käyttötapauksen kuvaus
 
-  * 1	Esim. Käsittelijä syöttää ja tallentaa asiakkaan uudet osoitetiedot järjestelmään.
-  * 2	Esim. Järjestelmä tarkistaa osoitetietojen oikeellisuuden (muodollinen tarkistus).
-  * 3	Esim.Järjestelmä hakee yleisrekisterijärjestelmästä (esim VTJ) asiakkaan osoitetiedot. Järjestelmä vertailee osoitetietoja.
-(P1)
-  * 4	Esim. Järjestelmä tallentaa hyväksytyt osoitetiedot kantaan ja ilmoittaa käyttäjälle tietojen tallennuksen onnistumisesta.
-  * 5	
+  * 1	Järjestelmä pyytää käyttäjää käynnistämään testauksen.
+  * 2	Järjestelmä testaa kaikki PetCapsule-yksikön valvontalaitteet sekä kaikki käyttäjän yksikköön asentamat lisälaitteet.
+  * 3	Käyttäjän asentamista lisälaitteista riippuen, järjestelmä joko testaa laitteistoa automaattisesti tai pyytää käyttäjältä palautetta testauksen edetessä. (P1) Esimerkiksi videovalvontaa testattaessa, järjestelmä kysyy käyttäjältä näkyykö kuva vai ei. 
 
 ### Poikkeukset
  
    * P1	
-
-Esim. P1 Järjestelmä ilmoittaa käyttäjälle, että tiedoissa on eroja. Järjestelmä näyttää käyttäjän syöttämät ja yleisrekisterijärjestelmästä saadut tiedot rinnakkain käsittelijän ruudulla.
-HUOM! Poikkeukset numeroidaan ja kukin sijoitetaan omaan ”lokeroon” ”, jotta niihin voidaan viitata tekstikuvauksesta.(Esim. P1) 
-Poikkeukseen kirjoitetaan vain poikkeus, ei tilannetta/käsittelysääntöä, joka johtaa poikkeukseen, ne on kirjoitettu tekstikuvaukseen tai tarvittaessa käsittelysääntöön. 
-
-Oletusarvoisesti käyttötapauksen suoritus keskeytyy poikkeukseen. Jos ei, siitä on mainittava.
-
-  * P2	
+Järjestelmä ilmoittaa käyttäjälle havaitusta virheestä. 
 	
 ### Lopputulos	
+PetCapsule-yksikön lisä- ja valvontalaiteiden toimivuus on testattu ja ne ovat toimintakunnossa. Yksikköä voidaan etäkäyttää. 
 
-Kuvataan mikä on käyttötapauksen lopputulos. Esim. Asiakkaan tietoja on päivitetty. Tiedot on tallennettu tietokantaan. Asiakkaalle on lähetetty vahvistus tietojen päivittämisestä.
-Muut vaatimukset v1	Kuvataan mitä muita vaatimuksia käyttötapaukselle asetetaan toiminnallisten vaatimusten lisäksi.
-Esim. Asiakastietojen haku perustietorekisteristä ei saa kestää yli 25sek.
-v2	
-v3	
+### Käyttötiheys 
+Järjestelmän testaus suoritetaan käyttöönoton yhteydessä sekä silloin kun käyttäjä sen haluaa erikseen suorittaa. 
 
-### Käyttötiheys	Kuvataan, kuinka usein käyttötapausta suoritetaan..
-
-Esim. Muutoksia tehdään n.100/päivässä
-
-### Muuta	Kuvataan muita käyttötapaukseen liittyviä oleellisia tietoja, kuten avoimia asioita, viittauksia käytettäviin koodistoihin jne.
+### Muuta 
