@@ -57,7 +57,7 @@ Tunnistetut asiakasprofiilit
 ![](https://www.lucidchart.com/publicSegments/view/ab346f74-2197-4f85-94ff-24d42cbac8f0/image.png)
 
 ### Pet Capsule-lisälaitteen ohjaus (Miten tapahtuu lisälaitteen ohjaus)
-![](https://www.lucidchart.com/publicSegments/view/2a8c91c5-a23d-41c6-b46a-843180013a51/image.png)
+![](https://www.lucidchart.com/publicSegments/view/8069c609-4877-4445-a5d9-60b24564e94a/image.png)
 
 
 ## Tärkeimmät piirteet/ominaisuudet (Features)
