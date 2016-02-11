@@ -62,16 +62,16 @@ Tunnistetut asiakasprofiilit
 
 ## Tärkeimmät piirteet/ominaisuudet (Features)
 
-### Ominaisuus 1
+### Ominaisuus 1 - Videopuhelu
 
 
-### Ominaisuus 2
+### Ominaisuus 2 - Ruokinta
 
 
-### Ominaisuus 3
+### Ominaisuus 3 - Robottiharja
 
 
-### Ominaisuus 4
+### Ominaisuus 4 - Lämpöpatteri
 
 
 ## Käyttötapaukset
