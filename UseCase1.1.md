@@ -3,6 +3,7 @@
 Käyttäjä antaa langattoman verkon tiedot järjestelmälle palveluun yhdistämistä varten. 
 
 ![](https://www.lucidchart.com/publicSegments/view/5c3c4b6c-2a40-4ca7-bf76-e5aaf48f429a/image.png)
+![](https://www.lucidchart.com/publicSegments/view/e10c827b-529a-481a-a3cc-e69b804b6391/image.png)
 
 ###Laatija: karppa1.
 
