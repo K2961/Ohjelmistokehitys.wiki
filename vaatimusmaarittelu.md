@@ -87,9 +87,9 @@ Tunnistetut asiakasprofiilit
 * [Käyttötapaus 2.1 - Puhelun muodostaminen](https://github.com/K2961/Ohjelmistokehitys/wiki/UseCase2.1)
 * [Käyttötapaus 2.2 - Puhelu](https://github.com/K2961/Ohjelmistokehitys/wiki/UseCase2.2)
 * [Käyttötapaus 2.3 - Puhelun purkaminen](https://github.com/K2961/Ohjelmistokehitys/wiki/UseCase2.3)
-* [Käyttötapaus 3.1](https://github.com/K2961/Ohjelmistokehitys/wiki/UseCase3.1)
-* [Käyttötapaus 3.2](https://github.com/K2961/Ohjelmistokehitys/wiki/UseCase3.2)
-* [Käyttötapaus 3.3](https://github.com/K2961/Ohjelmistokehitys/wiki/UseCase3.3)
+* [Käyttötapaus 3.1 - Lisälaitteen tunnistaminen](https://github.com/K2961/Ohjelmistokehitys/wiki/UseCase3.1)
+* [Käyttötapaus 3.2 - Lisälaite yhteyden muodostus](https://github.com/K2961/Ohjelmistokehitys/wiki/UseCase3.2)
+* [Käyttötapaus 3.3 - Lisälaitteen käyttäminen](https://github.com/K2961/Ohjelmistokehitys/wiki/UseCase3.3)
 
 ## Riskit  (Risks)
 
