@@ -1,24 +1,20 @@
 ## Lisälaitteen ohjaus: Tunnistaminen
 
-Yleiskuvaus	Kuvataan lyhyesti mikä on käyttötapauksen tarkoitus/ tehtävä. 
-Esim. Käyttäjä lisää, muuttaa tai poistaa tietoja
+Käyttäjä pääsee käyttämään lisälaitteita rekisteröinti ja henkilötietojen varmistuksen jälkeen. Tietokoneella tai älypuhelimen avulla.
 
 ## Kuva
 
 ![](https://www.lucidchart.com/publicSegments/view/4fa29357-3e8a-42a2-8965-82ebfca557a0/image.png)
 
 
-###Laatija	Kirjataan laatijan nimi.
+###Laatija: K2961.
 
-  * Päiväys / Versio	Kirjataan laatimispäivä ja versio.
-  * Prosessi	Kuvataan mihin prosessiin käyttötapaus kuuluu.
-  * Esim. Asiakastietojen käsittelyprosessi.
+  * 11.2.2016 / 0.2.
+  * Pet Capsule-yksikön käyttöönotto.
 	
-### Käyttäjäroolit	Kuvataan käyttötapauksen käyttäjäroolit	Roolin oikeudet
+### Käyttäjäroolit
 
-  * rooli 1	esim. käsittelijä	Luku- ja kirjoitusoikeudet
-  * rooli 2	esim. toinen järjestelmä	Luku- ja kirjoitusoikeudet
-  * rooli 3	esim. pääkäyttäjä	Kaikki oikeudet
+  * Persoona 1 käyttäjä
 
 ### Esitiedot/ehdot	
 
