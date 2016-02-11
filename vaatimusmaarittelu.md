@@ -65,17 +65,24 @@ Tunnistetut asiakasprofiilit
 ### Ominaisuus 1 - Videopuhelu
 
 Vaatimukset
-* Nopea yhteyden muodostus
+* Nopea yhteyden muodostus (alle 1s)
 * FullHD -kuvanlaatu
 
 ### Ominaisuus 2 - Ruokinta
 
+Vaatimukset
+* Vähintään viikon ruokavarasto
+* Ei saa jumittua (luukku toimii aktiivisesti painovoimaa vastaan)
 
 ### Ominaisuus 3 - Robottiharja
 
+Vaatimukset
+* Säädettävä voimankäyttö
 
-### Ominaisuus 4 - Lämpöpatteri
+### Ominaisuus 4 - Ilmastointi
 
+Vaatimukset
+* Lämpötilan säätö puolen asteen tarkkuudella
 
 ## Käyttötapaukset
 
