@@ -71,7 +71,8 @@ Vaatimukset
 ### Ominaisuus 2 - Ruokinta
 
 Vaatimukset
-* Vähintään viikon ruokavarasto
+* Ruoan määrän seuranta
+* Automaattinen ruokinta käyttäjän asettamina ajankohtina
 * Ei saa jumittua (luukku toimii aktiivisesti painovoimaa vastaan)
 
 ### Ominaisuus 3 - Robottiharja
@@ -82,7 +83,8 @@ Vaatimukset
 ### Ominaisuus 4 - Ilmastointi
 
 Vaatimukset
-* Lämpötilan säätö puolen asteen tarkkuudella
+* Lämpötilan säätö puolen Celsius-asteen tarkkuudella
+* Käyttäjä voi valita yksikköjärjestelmän
 
 ## Käyttötapaukset
 
