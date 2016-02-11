@@ -5,9 +5,7 @@ Esim. Käyttäjä lisää, muuttaa tai poistaa tietoja
 
 ## Kuva
 
-![](https://upload.wikimedia.org/wikipedia/commons/thumb/9/9d/Edit_an_article.svg/261px-Edit_an_article.svg.png)
-
-Alkuperäinen lähde: wikipedia.org
+![](https://www.lucidchart.com/publicSegments/view/54f6f4d5-f550-4cc9-9a8c-a0704ad88056/image.png)
 
 ###Laatija	Kirjataan laatijan nimi.
 
