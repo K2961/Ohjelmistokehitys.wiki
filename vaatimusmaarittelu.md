@@ -64,6 +64,9 @@ Tunnistetut asiakasprofiilit
 
 ### Ominaisuus 1 - Videopuhelu
 
+Vaatimukset
+* Nopea yhteyden muodostus
+* FullHD -kuvanlaatu
 
 ### Ominaisuus 2 - Ruokinta
 
