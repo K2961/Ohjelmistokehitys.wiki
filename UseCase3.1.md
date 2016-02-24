@@ -26,7 +26,7 @@ Käyttäjä pääsee käyttämään lisälaitteita rekisteröinti ja henkilötie
   * 2	Käyttäjä kirjautuu sisään ohjelmaan omilla tunnuksillaan.
   * 3	Ohjelma yhdistää palvelimelle, joka tarkistaa ja vertailee käyttäjän henkilö- ja rekisteröintitiedot.
   * 4	Tietojen ollessa oikeat käyttäjälle annetaan käyttöoikeudet Pet Capsulen ohjauskeskukseen. (P1)
-  * 5	Käyttäjä voi käyttää lisälaitteita reaali ajassa.
+  * 5	Käyttäjä voi käyttää lisälaitteita reaaliajassa.
 
 ### Poikkeukset
  
@@ -34,14 +34,10 @@ Käyttäjä pääsee käyttämään lisälaitteita rekisteröinti ja henkilötie
 	
 ### Lopputulos	
 
-Kuvataan mikä on käyttötapauksen lopputulos. Esim. Asiakkaan tietoja on päivitetty. Tiedot on tallennettu tietokantaan. Asiakkaalle on lähetetty vahvistus tietojen päivittämisestä.
-Muut vaatimukset v1	Kuvataan mitä muita vaatimuksia käyttötapaukselle asetetaan toiminnallisten vaatimusten lisäksi.
-Esim. Asiakastietojen haku perustietorekisteristä ei saa kestää yli 25sek.
-v2	
-v3	
+Asiakkaan tuotteet on tunnistettu. Tiedot täsmäävät tietokannassa. Asiakkaalle on lähetetty sähköpostilla vahvistus tuotteen rekisteröinnistä.
+Muut vaatimukset 
+v1 Kirjautumisen ja tietojen tarkistuksen tulee kestää max. 20sek.
 
-### Käyttötiheys	Kuvataan, kuinka usein käyttötapausta suoritetaan..
+### Käyttötiheys
 
-Esim. Muutoksia tehdään n.100/päivässä
-
-### Muuta	Kuvataan muita käyttötapaukseen liittyviä oleellisia tietoja, kuten avoimia asioita, viittauksia käytettäviin koodistoihin jne.
+Tunnistetiedot tarkistetaan kerran viikossa mahdollisten väärinkäytösten tunnistamiseksi.
