@@ -1,14 +1,12 @@
 ## Lisälaitteen ohjaus: Yhdistäminen laitteeseen
 
- *Käyttäjä avaa tietokoneelle tai älypuhelimelle asennetun ohjelman ja kirjautuu siihen sisään.
- *Laite yhdistää automaattisesti rekisteröityihin laitteisiin, joihin käyttäjätunnuksilla on oikeus. 
+ * Käyttäjä avaa tietokoneelle tai älypuhelimelle asennetun ohjelman ja kirjautuu siihen sisään.
+ * Laite yhdistää automaattisesti rekisteröityihin laitteisiin, joihin käyttäjätunnuksilla on oikeus. 
 
 
 ## Kuva
 
 ![](https://www.lucidchart.com/publicSegments/view/f13c6fe9-9c8d-4d77-9a64-8d12fddde5a6/image.png)
-
-Alkuperäinen lähde: wikipedia.org
 
 ###Laatija	K2961
 
