@@ -1,29 +1,27 @@
 ## Lisälaitteen ohjaus: Yhdistäminen laitteeseen
 
-Yleiskuvaus	Kuvataan lyhyesti mikä on käyttötapauksen tarkoitus/ tehtävä. 
-Esim. Käyttäjä lisää, muuttaa tai poistaa tietoja
+ *Käyttäjä avaa tietokoneelle tai älypuhelimelle asennetun ohjelman ja kirjautuu siihen sisään.
+ *Laite yhdistää automaattisesti rekisteröityihin laitteisiin, joihin käyttäjätunnuksilla on oikeus. 
+
 
 ## Kuva
 
-![](https://upload.wikimedia.org/wikipedia/commons/thumb/9/9d/Edit_an_article.svg/261px-Edit_an_article.svg.png)
+![](https://www.lucidchart.com/publicSegments/view/f13c6fe9-9c8d-4d77-9a64-8d12fddde5a6/image.png)
 
 Alkuperäinen lähde: wikipedia.org
 
-###Laatija	Kirjataan laatijan nimi.
+###Laatija	K2961
 
-  * Päiväys / Versio	Kirjataan laatimispäivä ja versio.
-  * Prosessi	Kuvataan mihin prosessiin käyttötapaus kuuluu.
-  * Esim. Asiakastietojen käsittelyprosessi.
+  * 11.2.2016 / 0.2.
+  * Pet Capsule-yksikön käyttöönotto.
 	
-### Käyttäjäroolit	Kuvataan käyttötapauksen käyttäjäroolit	Roolin oikeudet
+### Käyttäjäroolit
 
-  * rooli 1	esim. käsittelijä	Luku- ja kirjoitusoikeudet
-  * rooli 2	esim. toinen järjestelmä	Luku- ja kirjoitusoikeudet
-  * rooli 3	esim. pääkäyttäjä	Kaikki oikeudet
+  * Persoona 1 käyttäjä
 
 ### Esitiedot/ehdot	
 
-  * Kuvataan käyttötapauksen esiehdot, kuten esim. mitä järjestelmä tietää, mitä tietoja järjestelmä tarvitsee, mitä pitää olla tehtynä, mitä käyttötapaus olettaa, missä tilassa järjestelmä on, jotta käyttötapaus voidaan suorittaa. 	
+ 
   * Esim. Käsittelijä on kirjautunut järjestelmään omilla tunnuksillaan. Käsittelijä on syöttänyt asiakasnumeron järjestelmään. Järjestelmä on hakenut asiakkaan tiedot asiakastietokannasta ja avannut ne käsittelijälle.
 
 ### Käyttötapauksen kuvaus
