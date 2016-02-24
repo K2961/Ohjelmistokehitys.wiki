@@ -27,14 +27,11 @@
 
 ### Käyttötapauksen kuvaus
 
-  * 1	Käyttäjä avaa ohjelman.
-  * 2	Ohjelma tarkistaa käyttäjätunnuksen aitouden ja käyttöoikeudet sekä rekisteröintitiedot.
-(P1)
-  * 3	Ohjelma yhdistää automaattisesti viimeksi rekisteröityyn PetCapsule lisälaitteeseen.
-(P2)
- * 4 Käyttäjän lopettaessa varmistetaan ohjelman lopetus käyttäjältä ja kirjataan käyttäjä ulos.
-(P3)
- * 5 Ohjelma sammutetaan.
+  * 1 Käyttäjä avaa ohjelman.
+  * 2 Ohjelma tarkistaa käyttäjätunnuksen aitouden ja käyttöoikeudet sekä rekisteröintitiedot.(P1)
+  * 3 Ohjelma yhdistää automaattisesti viimeksi rekisteröityyn PetCapsule lisälaitteeseen.(P2)
+  * 4 Käyttäjän lopettaessa varmistetaan ohjelman lopetus käyttäjältä ja kirjataan käyttäjä ulos.(P3)
+  * 5 Ohjelma sammutetaan.
 
 ### Poikkeukset
  
