@@ -12,8 +12,9 @@ Sed non nisi id ligula interdum mattis. Fusce vel ullamcorper nunc. Nulla pharet
 
 Täitä käyttötapauksia voidaan tarvittaessa käyttää hyväksyntätesteinä tai pohjana niille.
 
-* [Use Case 1](link to use case)
-* [Use Case 1](link to use case)
+* [Use Case 2.1 - Puhelun muodostaminen](https://github.com/K2961/Ohjelmistokehitys/wiki/UseCase2.1)
+* [Use Case 2.2 - Puhelu](https://github.com/K2961/Ohjelmistokehitys/wiki/UseCase2.2)
+* [Use Case 2.3 - Puhelun purkaminen](https://github.com/K2961/Ohjelmistokehitys/wiki/UseCase2.3)
 
 
 ### Alustavat käyttäjätarinat (User Storys)
