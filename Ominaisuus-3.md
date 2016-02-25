@@ -1,16 +1,16 @@
 # Ominaisuus XXXXXXX
 
 * Ominaisuuden vastuuhenkilö: K2961
-* Status (Ehdotus/Hyväksytty/Hylätty)
+* Status Ehdotus
 
 ### Kuvaus
 
-Sed non nisi id ligula interdum mattis. Fusce vel ullamcorper nunc. Nulla pharetra dui ut enim semper semper. Aenean ut leo tortor. Fusce felis nibh, malesuada vitae nibh at, rhoncus feugiat leo. Nam vehicula vitae ligula vitae condimentum. Ut maximus metus nec lorem ultrices elementum.
+PetCapsule -yksikköön liitettävä robottiharja. Robottiharjan harjausnopeutta ja voimakkuutta voi säätää halutunlaiseksi. Harjauksen yhteyteen voi valita joko kuivapesun tai sitten veden kera pesemisen harjan kera tai ilman.
 
 
 ### Käyttötapaukset (Use Cases)
 
-Täitä käyttötapauksia voidaan tarvittaessa käyttää hyväksyntätesteinä tai pohjana niille.
+näitä käyttötapauksia voidaan tarvittaessa käyttää hyväksyntätesteinä tai pohjana niille.
 
 * [Use Case 1](link to use case)
 * [Use Case 1](link to use case)
@@ -18,9 +18,9 @@ Täitä käyttötapauksia voidaan tarvittaessa käyttää hyväksyntätesteinä 
 
 ### Alustavat käyttäjätarinat (User Storys)
 
-* _Käyttäjänä haluan, että lorem ipsum on näkyvillä koko käytön ajan, koska se tuo minulle turvallisen olon_
-* _Ylläpitäjänä haluan, että tervehdysviesti on vaihdettavissa, koska se virkistää työntekoa!_
-#3
+* _Käyttäjänä haluan, että lemmikkiäni harjataan kevyesti ja monipuolisesti, kun en ole kotona._
+* _Käyttäjänä toivon, että kovasti hilseilevää lemmikkiä pestään sopivan lämpimällä vedellä sekä harjataan hoitoshamppoolla._
+* _Käyttäjänä haluan, että lemmikkiäni harjataan kovempaa, jotta kaikki irtokarvat lähtisivät, että kalliit mattoni olisivat puhtaampia._
 
 ### Käyttöliittymänäkymä/mock
 
@@ -29,13 +29,15 @@ Täitä käyttötapauksia voidaan tarvittaessa käyttää hyväksyntätesteinä 
 
 ### Ominaisuuteen liittyvät toiminnalliset vaatimukset
 
-* Käyttäjä näkee jatkuvasti ruudulla "Lorem Ipsum"-viestin
-* Tervehdysviesti on pääkäyttäjän muokattavissa
+* Säädettävä voimakkuus, eläin ei saa kärsiä.
+* Kuiva- ja märkäharjaus vaihtoehdot.
+* Nopea lemmikin turkin kuivaus.
+* Harja tunnistaa onko turkissa irtokarvoja, joita harjata pois.
 
 ### Ominaisuuteen liittävät ei-toiminnalliset vaatimukset
 
-* Uuden tervehdysviestin generointi saa kestää < 0.5 s
-* 
+* Harjauksen pitää alkaa max < 0.5 s käyttäjän painalluksesta.
+* Harjauksen voimakkuuden pitää vaihtua reaaliajassa.
 
 ### Ominaisuuteen liittyvät rajaukset
 
@@ -45,7 +47,7 @@ Täitä käyttötapauksia voidaan tarvittaessa käyttää hyväksyntätesteinä 
 ### Testauksessa huomioitavaa:
 
 * Käyttäjäpalaute on otettava huomioon mahdollisimman aikaisessa vaiheessa
-* 
+* Eläimet eivät saa kärsiä.
 
 
 ### Aikataulu/Roadmap
