@@ -62,25 +62,25 @@ Tunnistetut asiakasprofiilit
 
 ## Tärkeimmät piirteet/ominaisuudet (Features)
 
-### Ominaisuus 1 - Videopuhelu
+### [Ominaisuus 1 - Videopuhelu](https://github.com/K2961/Ohjelmistokehitys/wiki/Ominaisuus-1)
 
 Vaatimukset
 * Nopea yhteyden muodostus (alle 1s)
 * FullHD -kuvanlaatu
 
-### Ominaisuus 2 - Ruokinta
+### [Ominaisuus 2 - Ruokinta](https://github.com/K2961/Ohjelmistokehitys/wiki/Ominaisuus-2)
 
 Vaatimukset
 * Ruoan määrän seuranta
 * Automaattinen ruokinta käyttäjän asettamina ajankohtina
 * Ei saa jumittua (luukku toimii aktiivisesti painovoimaa vastaan)
 
-### Ominaisuus 3 - Robottiharja
+### [Ominaisuus 3 - Robottiharja](https://github.com/K2961/Ohjelmistokehitys/wiki/Ominaisuus-3)
 
 Vaatimukset
 * Säädettävä voimankäyttö
 
-### Ominaisuus 4 - Ilmastointi
+### [Ominaisuus 4 - Ilmastointi](https://github.com/K2961/Ohjelmistokehitys/wiki/Ominaisuus-4)
 
 Vaatimukset
 * Lämpötilan säätö puolen Celsius-asteen tarkkuudella
