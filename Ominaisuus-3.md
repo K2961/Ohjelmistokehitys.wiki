@@ -1,4 +1,4 @@
-# Ominaisuus Ominaisuus 3
+# Ominaisuus Robottiharja
 
 * Ominaisuuden vastuuhenkilö: K2961
 * Status Ehdotus
