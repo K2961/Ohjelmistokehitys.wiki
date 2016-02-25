@@ -1,4 +1,4 @@
-# Ominaisuus XXXXXXX
+# Ominaisuus Ruokinta
 
 * Ominaisuuden vastuuhenkilö: karppa1
 * Status (Ehdotus/Hyväksytty/Hylätty)
