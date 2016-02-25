@@ -1,20 +1,11 @@
 # Ominaisuus Ruokinta
 
 * Ominaisuuden vastuuhenkilö: karppa1
-* Status (Ehdotus/Hyväksytty/Hylätty)
+* Status (Ehdotus)
 
 ### Kuvaus
 
-Sed non nisi id ligula interdum mattis. Fusce vel ullamcorper nunc. Nulla pharetra dui ut enim semper semper. Aenean ut leo tortor. Fusce felis nibh, malesuada vitae nibh at, rhoncus feugiat leo. Nam vehicula vitae ligula vitae condimentum. Ut maximus metus nec lorem ultrices elementum.
-
-
-### Käyttötapaukset (Use Cases)
-
-Näitä käyttötapauksia voidaan tarvittaessa käyttää hyväksyntätesteinä tai pohjana niille.
-
-* [Use Case 1](link to use case)
-* [Use Case 1](link to use case)
-
+Käyttäjä voi määritellä lemmikin ruokinnan tapahtuvan automaattisesti haluaminaan ajankohtina sekä seurata etätänä automaatissa olevaa ruoan määrää.
 
 ### Alustavat käyttäjätarinat (User Storys)
 
@@ -29,13 +20,12 @@ Näitä käyttötapauksia voidaan tarvittaessa käyttää hyväksyntätesteinä 
 
 ### Ominaisuuteen liittyvät toiminnalliset vaatimukset
 
-* Käyttäjä näkee jatkuvasti ruudulla "Lorem Ipsum"-viestin
-* Tervehdysviesti on pääkäyttäjän muokattavissa
+* Ruuan määrän seuranta
+* Automaattinen ruokinta käyttäjän asettamina ajankohtina
 
 ### Ominaisuuteen liittävät ei-toiminnalliset vaatimukset
 
-* Uuden tervehdysviestin generointi saa kestää < 0.5 s
-* 
+* Ei saa jumittua (luukku toimii aktiivisesti painovoimaa vastaan)
 
 ### Ominaisuuteen liittyvät rajaukset
 
