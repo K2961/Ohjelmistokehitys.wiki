@@ -1,6 +1,6 @@
 # Ominaisuus XXXXXXX
 
-* Ominaisuuden vastuuhenkilö: Marko Polo
+* Ominaisuuden vastuuhenkilö: K2961
 * Status (Ehdotus/Hyväksytty/Hylätty)
 
 ### Kuvaus
