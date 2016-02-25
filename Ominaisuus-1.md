@@ -35,8 +35,8 @@ Täitä käyttötapauksia voidaan tarvittaessa käyttää hyväksyntätesteinä 
 
 ### Ominaisuuteen liittävät ei-toiminnalliset vaatimukset
 
-* Uuden tervehdysviestin generointi saa kestää < 0.5 s
-* 
+* Nopea yhteyden muodostus (alle 1s)
+* FullHD -kuvanlaatu
 
 ### Ominaisuuteen liittyvät rajaukset
 
