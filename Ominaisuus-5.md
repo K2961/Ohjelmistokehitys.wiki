@@ -19,7 +19,6 @@ Näitä käyttötapauksia voidaan tarvittaessa käyttää hyväksyntätesteinä 
 
 * _Käyttäjänä haluan tietää sillä hetkellä kuuluvan radiokanavan taajuuden.
 * _Käyttäjänä haluan tietää kuuluuko valitsemani radiokanava kunnolla.
-#3
 
 ### Käyttöliittymänäkymä/mock
 
