@@ -89,8 +89,14 @@ Vaatimukset
 ### [Ominaisuus 5 - Radio](https://github.com/K2961/Ohjelmistokehitys/wiki/Ominaisuus-5)
 
 Vaatimukset
-*
-*
+* _
+* _
+
+### [Ominaisuus 6 - Videovalvonta](https://github.com/K2961/Ohjelmistokehitys/wiki/Ominaisuus-4)
+
+Vaatimukset
+* _
+* _
 
 ## Käyttötapaukset
 
