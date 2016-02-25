@@ -5,8 +5,7 @@
 
 ### Kuvaus
 
-Sed non nisi id ligula interdum mattis. Fusce vel ullamcorper nunc. Nulla pharetra dui ut enim semper semper. Aenean ut leo tortor. Fusce felis nibh, malesuada vitae nibh at, rhoncus feugiat leo. Nam vehicula vitae ligula vitae condimentum. Ut maximus metus nec lorem ultrices elementum.
-
+PetCapsulessa tulee vakiona mukana kamera ja näyttö, jotka mahdollistavat videopuhelun käyttäjän ja lemmikin välillä.
 
 ### Käyttötapaukset (Use Cases)
 
@@ -19,8 +18,8 @@ Näitä käyttötapauksia voidaan tarvittaessa käyttää hyväksyntätesteinä 
 
 ### Alustavat käyttäjätarinat (User Storys)
 
-* Käyttäjänä haluan, että kuvanlaatu on vähintään 1080p.
-* Käyttäjänä haluan, että puhelun muodostumiseen menee enintään sekunti.
+* Käyttäjänä haluan ihailla elukkaa teräväpiirtoisena.
+* Käyttäjänä haluan, ettei puhelun muodostumiseen mene sekuntia kauempaa.
 
 ### Käyttöliittymänäkymä/mock
 
@@ -29,8 +28,9 @@ Näitä käyttötapauksia voidaan tarvittaessa käyttää hyväksyntätesteinä 
 
 ### Ominaisuuteen liittyvät toiminnalliset vaatimukset
 
-* Käyttäjä näkee jatkuvasti ruudulla "Lorem Ipsum"-viestin
-* Tervehdysviesti on pääkäyttäjän muokattavissa
+* Kameran on voitava seurata elukkaa.
+* Näytön on oltava näkyvässä paikassa.
+* Kapselin on voitava ilmoittaa elukalle puhelusta.
 
 ### Ominaisuuteen liittävät ei-toiminnalliset vaatimukset
 
