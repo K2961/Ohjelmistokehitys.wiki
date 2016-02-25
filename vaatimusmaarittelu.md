@@ -75,7 +75,7 @@ Vaatimukset
 * Automaattinen ruokinta käyttäjän asettamina ajankohtina
 * Ei saa jumittua (luukku toimii aktiivisesti painovoimaa vastaan)
 
-### [Ominaisuus 3 - Robottiharja](https://github.com/K2961/Ohjelmistokehitys/wiki/Ominaisuus-3)
+### [Ominaisuus 3 - Robottiharja (pesupalvelu)](https://github.com/K2961/Ohjelmistokehitys/wiki/Ominaisuus-3)
 
 Vaatimukset
 * Säädettävä voimankäyttö
@@ -92,11 +92,30 @@ Vaatimukset
 * _
 * _
 
-### [Ominaisuus 6 - Videovalvonta](https://github.com/K2961/Ohjelmistokehitys/wiki/Ominaisuus-4)
+### [Ominaisuus 6 - Videovalvonta](https://github.com/K2961/Ohjelmistokehitys/wiki/Ominaisuus-6)
 
 Vaatimukset
 * _
 * _
+
+### [Ominaisuus 7 - Aromaterapia (hajusteet)](https://github.com/K2961/Ohjelmistokehitys/wiki/Ominaisuus-7)
+
+Vaatimukset
+* _
+* _
+
+### [Ominaisuus 8 - Verkkopalvelu](https://github.com/K2961/Ohjelmistokehitys/wiki/Ominaisuus-8)
+
+Vaatimukset
+* _
+* _
+
+### [Ominaisuus 9 - Leikittijä](https://github.com/K2961/Ohjelmistokehitys/wiki/Ominaisuus-9)
+
+Vaatimukset
+* _
+* _
+
 
 ## Käyttötapaukset
 
