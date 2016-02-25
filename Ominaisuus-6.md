@@ -1,7 +1,7 @@
 # Ominaisuus 6 - Videovalvonta
 
 * Ominaisuuden vastuuhenkilö: [VilRan](https://github.com/VilRan)
-* Status (Ehdotus/Hyväksytty/Hylätty)
+* Status: Ehdotus
 
 ### Kuvaus
 
@@ -10,11 +10,7 @@ Sed non nisi id ligula interdum mattis. Fusce vel ullamcorper nunc. Nulla pharet
 
 ### Käyttötapaukset (Use Cases)
 
-Täitä käyttötapauksia voidaan tarvittaessa käyttää hyväksyntätesteinä tai pohjana niille.
-
-* [Use Case 1](link to use case)
-* [Use Case 1](link to use case)
-
+...
 
 ### Alustavat käyttäjätarinat (User Storys)
 
