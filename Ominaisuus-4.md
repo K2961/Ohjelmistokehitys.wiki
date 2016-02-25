@@ -1,11 +1,11 @@
-# Ominaisuus 4 Leikittäjä
+# Ominaisuus 4 - Ilmastointi
 
-* Ominaisuuden vastuuhenkilö: K2961
-* Status Ehdotus
+* Ominaisuuden vastuuhenkilö: [VilRan](https://github.com/VilRan)
+* Status: Ehdotus
 
 ### Kuvaus
 
-Leikittäjä lisälaite tunnistaa lemmikin turhautuneet ja tylsistyneet eleet. Järjestää lemmikille virikettä heiluttaen lemmikille rakasta lelua tai heittää lelua noudettavaksi.
+Sed non nisi id ligula interdum mattis. Fusce vel ullamcorper nunc. Nulla pharetra dui ut enim semper semper. Aenean ut leo tortor. Fusce felis nibh, malesuada vitae nibh at, rhoncus feugiat leo. Nam vehicula vitae ligula vitae condimentum. Ut maximus metus nec lorem ultrices elementum.
 
 
 ### Käyttötapaukset (Use Cases)
@@ -18,9 +18,9 @@ Täitä käyttötapauksia voidaan tarvittaessa käyttää hyväksyntätesteinä 
 
 ### Alustavat käyttäjätarinat (User Storys)
 
-* _Käyttäjänä haluan, että lemmikkini saa liikuntaa ja leikkii turvallisesti._
-* _Käyttäjänä haluan, että lemmikilläni ei ole tylsää yksin kotona._
-* _Käyttäjänä haluan, että lemmikkiä leikitetään hänen lempi lelullaan._
+* _Käyttäjänä haluan, että lorem ipsum on näkyvillä koko käytön ajan, koska se tuo minulle turvallisen olon_
+* _Ylläpitäjänä haluan, että tervehdysviesti on vaihdettavissa, koska se virkistää työntekoa!_
+#3
 
 ### Käyttöliittymänäkymä/mock
 
@@ -29,14 +29,13 @@ Täitä käyttötapauksia voidaan tarvittaessa käyttää hyväksyntätesteinä 
 
 ### Ominaisuuteen liittyvät toiminnalliset vaatimukset
 
-* Käyttäjä voi leikittää lemmikkiä silloin kun haluaa.
-* Turvallista leikittämistä ilman vaaroja.
-* Lemmikin lelusta pidetään hyvää huolta.
+* Lämpötilan säätö puolen Celsius-asteen tarkkuudella
+* Käyttäjä voi valita yksikköjärjestelmän
 
 ### Ominaisuuteen liittävät ei-toiminnalliset vaatimukset
 
-* Leikittäjän täytyy alkaa toimimaan < 0.6 käyttäjän napin painalluksesta.
-* Leikittäjä huomaa, jos lemmikki on liian väsynyt riehumaan.
+* Uuden tervehdysviestin generointi saa kestää < 0.5 s
+* 
 
 ### Ominaisuuteen liittyvät rajaukset
 
@@ -45,8 +44,8 @@ Täitä käyttötapauksia voidaan tarvittaessa käyttää hyväksyntätesteinä 
 
 ### Testauksessa huomioitavaa:
 
-* Käyttäjäpalaute on otettava huomioon mahdollisimman aikaisessa vaiheessa.
-* Eläinten leikittäminen oltava turvallista.
+* Käyttäjäpalaute on otettava huomioon mahdollisimman aikaisessa vaiheessa
+* 
 
 
 ### Aikataulu/Roadmap
