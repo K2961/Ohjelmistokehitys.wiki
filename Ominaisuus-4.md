@@ -1,4 +1,4 @@
-# Ominaisuus XXXXXXX
+# Ominaisuus 4
 
 * Ominaisuuden vastuuhenkilö: K2961
 * Status (Ehdotus/Hyväksytty/Hylätty)
