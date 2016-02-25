@@ -1,4 +1,4 @@
-# Ominaisuus XXXXXXX
+# Ominaisuus 1 - Videopuhelu
 
 * Ominaisuuden vastuuhenkilö: [VilRan](https://github.com/VilRan)
 * Status (Ehdotus/Hyväksytty/Hylätty)
