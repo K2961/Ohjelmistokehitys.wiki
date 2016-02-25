@@ -1,4 +1,4 @@
-# Ominaisuus XXXXXXX
+# Ominaisuus Ominaisuus 3
 
 * Ominaisuuden vastuuhenkilö: K2961
 * Status Ehdotus
