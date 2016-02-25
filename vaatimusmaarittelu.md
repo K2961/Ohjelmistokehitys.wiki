@@ -110,7 +110,7 @@ Vaatimukset
 * _
 * _
 
-### [Ominaisuus 9 - Leikittijä](https://github.com/K2961/Ohjelmistokehitys/wiki/Ominaisuus-9)
+### [Ominaisuus 9 - Leikittäjä](https://github.com/K2961/Ohjelmistokehitys/wiki/Ominaisuus-9)
 
 Vaatimukset
 * _
