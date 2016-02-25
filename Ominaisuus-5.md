@@ -1,12 +1,11 @@
 # Ominaisuus Radio
 
 * Ominaisuuden vastuuhenkilö: karppa1
-* Status (Ehdotus/Hyväksytty/Hylätty)
+* Status (Ehdotus)
 
 ### Kuvaus
 
-Sed non nisi id ligula interdum mattis. Fusce vel ullamcorper nunc. Nulla pharetra dui ut enim semper semper. Aenean ut leo tortor. Fusce felis nibh, malesuada vitae nibh at, rhoncus feugiat leo. Nam vehicula vitae ligula vitae condimentum. Ut maximus metus nec lorem ultrices elementum.
-
+Käyttäjä voi halutessaan laittaa lemmikilleen radion (musiikkia, puhetta jne.) päälle ja pois, joko paikallisesti tai etänä.
 
 ### Käyttötapaukset (Use Cases)
 
@@ -29,18 +28,12 @@ Näitä käyttötapauksia voidaan tarvittaessa käyttää hyväksyntätesteinä 
 
 ### Ominaisuuteen liittyvät toiminnalliset vaatimukset
 
-* Käyttäjä näkee jatkuvasti ruudulla "Lorem Ipsum"-viestin
-* Tervehdysviesti on pääkäyttäjän muokattavissa
-
-### Ominaisuuteen liittävät ei-toiminnalliset vaatimukset
-
-* Uuden tervehdysviestin generointi saa kestää < 0.5 s
-* 
+* Käyttäjä näkee sillä hetkellä kuuluvan radiokanavan taajuuden.
+* Käyttäjä saa ilmoituksen, mikäli kanava ei kuulu kunnolla.
 
 ### Ominaisuuteen liittyvät rajaukset
 
 * Tervehdysviestin muodon on noudatettava standardia ZZZ123.1
-
 
 ### Testauksessa huomioitavaa:
 
