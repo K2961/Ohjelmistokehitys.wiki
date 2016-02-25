@@ -1,6 +1,6 @@
-# Ominaisuus XXXXXXX
+# Ominaisuus 6 - Videovalvonta
 
-* Ominaisuuden vastuuhenkilö: Marko Polo
+* Ominaisuuden vastuuhenkilö: [VilRan](https://github.com/VilRan)
 * Status (Ehdotus/Hyväksytty/Hylätty)
 
 ### Kuvaus
