@@ -10,7 +10,7 @@ Sed non nisi id ligula interdum mattis. Fusce vel ullamcorper nunc. Nulla pharet
 
 ### Käyttötapaukset (Use Cases)
 
-...
+* ...
 
 ### Alustavat käyttäjätarinat (User Storys)
 
