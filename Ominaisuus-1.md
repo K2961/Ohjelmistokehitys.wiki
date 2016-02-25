@@ -1,6 +1,6 @@
 # Ominaisuus XXXXXXX
 
-* Ominaisuuden vastuuhenkilö: Marko Polo
+* Ominaisuuden vastuuhenkilö: [VilRan](https://github.com/VilRan)
 * Status (Ehdotus/Hyväksytty/Hylätty)
 
 ### Kuvaus
