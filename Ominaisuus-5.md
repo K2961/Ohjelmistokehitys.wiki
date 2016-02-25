@@ -17,8 +17,8 @@ Näitä käyttötapauksia voidaan tarvittaessa käyttää hyväksyntätesteinä 
 
 ### Alustavat käyttäjätarinat (User Storys)
 
-* _Käyttäjänä haluan tietää sillä hetkellä kuuluvan radiokanavan taajuuden.
-* _Käyttäjänä haluan tietää kuuluuko valitsemani radiokanava kunnolla.
+* _Käyttäjänä haluan tietää sillä hetkellä kuuluvan radiokanavan taajuuden._
+* _Käyttäjänä haluan tietää kuuluuko valitsemani radiokanava kunnolla._
 
 ### Käyttöliittymänäkymä/mock
 
