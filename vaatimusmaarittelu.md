@@ -86,6 +86,12 @@ Vaatimukset
 * Lämpötilan säätö puolen Celsius-asteen tarkkuudella
 * Käyttäjä voi valita yksikköjärjestelmän
 
+### [Ominaisuus 5 - Radio](https://github.com/K2961/Ohjelmistokehitys/wiki/Ominaisuus-5)
+
+Vaatimukset
+*
+*
+
 ## Käyttötapaukset
 
 
