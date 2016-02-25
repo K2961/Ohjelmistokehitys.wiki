@@ -1,11 +1,11 @@
-# Ominaisuus XXXXXXX
+# Ominaisuus Aromaterapia (hajusteet)
 
 * Ominaisuuden vastuuhenkilö: K2961
-* Status (Ehdotus/Hyväksytty/Hylätty)
+* Status Ehdotus
 
 ### Kuvaus
 
-Sed non nisi id ligula interdum mattis. Fusce vel ullamcorper nunc. Nulla pharetra dui ut enim semper semper. Aenean ut leo tortor. Fusce felis nibh, malesuada vitae nibh at, rhoncus feugiat leo. Nam vehicula vitae ligula vitae condimentum. Ut maximus metus nec lorem ultrices elementum.
+Aromaterapia lisälaite tuo lemmikin elämään turvaa tutulla omistajan hajuvedellä tai luonnontuoksuilla.
 
 
 ### Käyttötapaukset (Use Cases)
@@ -18,9 +18,8 @@ Täitä käyttötapauksia voidaan tarvittaessa käyttää hyväksyntätesteinä 
 
 ### Alustavat käyttäjätarinat (User Storys)
 
-* _Käyttäjänä haluan, että lorem ipsum on näkyvillä koko käytön ajan, koska se tuo minulle turvallisen olon_
-* _Ylläpitäjänä haluan, että tervehdysviesti on vaihdettavissa, koska se virkistää työntekoa!_
-#3
+* _Käyttäjänä haluan, että lemmikkini haistaa käyttämäni hajuveden nukkuessaan ja tuntee olonsa turvalliseksi ajatellen minun olevan kotona_
+* _Käyttäjänä haluan, että lemmikki voi tuoksujen avulla kuvitella olevansa ulkona sisätiloista_
 
 ### Käyttöliittymänäkymä/mock
 
@@ -29,13 +28,14 @@ Täitä käyttötapauksia voidaan tarvittaessa käyttää hyväksyntätesteinä 
 
 ### Ominaisuuteen liittyvät toiminnalliset vaatimukset
 
-* Käyttäjä näkee jatkuvasti ruudulla "Lorem Ipsum"-viestin
-* Tervehdysviesti on pääkäyttäjän muokattavissa
+* Hajuste on käyttäjän valittavissa.
+* Käyttäjän on mahdollista suihkuttaa hajuvettä milloin haluaa.
+* Hajusteen oltaa turvallista eläimille.
 
 ### Ominaisuuteen liittävät ei-toiminnalliset vaatimukset
 
-* Uuden tervehdysviestin generointi saa kestää < 0.5 s
-* 
+* Hajustetta täytyy suihkuttaa 0.2 sekuntia kerrallaan
+* Hajustetta ei saa ruiskuttaa eläimen turkkiin
 
 ### Ominaisuuteen liittyvät rajaukset
 
@@ -45,7 +45,7 @@ Täitä käyttötapauksia voidaan tarvittaessa käyttää hyväksyntätesteinä 
 ### Testauksessa huomioitavaa:
 
 * Käyttäjäpalaute on otettava huomioon mahdollisimman aikaisessa vaiheessa
-* 
+* Hajuvedenkäyttö eläimien kanssa
 
 
 ### Aikataulu/Roadmap
