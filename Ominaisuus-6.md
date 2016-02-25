@@ -15,8 +15,7 @@ Sed non nisi id ligula interdum mattis. Fusce vel ullamcorper nunc. Nulla pharet
 ### Alustavat käyttäjätarinat (User Storys)
 
 * Käyttäjänä haluan saada ilmoituksen kun Elukka on lähtenyt liikkeelle.
-* _Ylläpitäjänä haluan, että tervehdysviesti on vaihdettavissa, koska se virkistää työntekoa!_
-#3
+* Käyttäjänä haluan, ettei laite turhaan kuluta virtaa tai kaistanleveyttä.
 
 ### Käyttöliittymänäkymä/mock
 
@@ -25,6 +24,7 @@ Sed non nisi id ligula interdum mattis. Fusce vel ullamcorper nunc. Nulla pharet
 
 ### Ominaisuuteen liittyvät toiminnalliset vaatimukset
 
+* Ominaisuuden voi kytkeä pois käytöstä.
 * Palvelu lähettää käyttäjälle ilmoituksia kun tilassa alkaa tapahtua muutoksia.
 
 ### Ominaisuuteen liittävät ei-toiminnalliset vaatimukset
