@@ -19,9 +19,8 @@ Näitä käyttötapauksia voidaan tarvittaessa käyttää hyväksyntätesteinä 
 
 ### Alustavat käyttäjätarinat (User Storys)
 
-* _Käyttäjänä haluan, että lorem ipsum on näkyvillä koko käytön ajan, koska se tuo minulle turvallisen olon_
-* _Ylläpitäjänä haluan, että tervehdysviesti on vaihdettavissa, koska se virkistää työntekoa!_
-#3
+* Käyttäjänä haluan, että kuvanlaatu on vähintään 1080p.
+* Käyttäjänä haluan, että puhelun muodostumiseen menee enintään sekunti.
 
 ### Käyttöliittymänäkymä/mock
 
