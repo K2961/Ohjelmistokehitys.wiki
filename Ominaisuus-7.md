@@ -12,7 +12,7 @@ Aromaterapia lisälaite tuo lemmikin elämään turvaa tutulla omistajan hajuved
 
 Täitä käyttötapauksia voidaan tarvittaessa käyttää hyväksyntätesteinä tai pohjana niille.
 
-* [Use Case 1](link to use case)
+* [Blueprint](https://camo.githubusercontent.com/7d3e2038413a81c9b6af2f358cbddaac15a18989/68747470733a2f2f7777772e6c7563696463686172742e636f6d2f7075626c69635365676d656e74732f766965772f32306539613032632d383830332d343036662d616163312d3037343165316532383137302f696d6167652e706e67)
 * [Use Case 1](link to use case)
 
 
