@@ -15,7 +15,7 @@ Käyttäjä voi määritellä lemmikin ruokinnan tapahtuvan automaattisesti halu
 
 ### Käyttöliittymänäkymä/mock
 
-![](https://openclipart.org/image/300px/svg_to_png/178764/1370010418.png&disposition=attachment)
+![](https://www.fluidui.com/editor/live/preview/p_rUUvusUbSixTtJIfrtJdcUl0GTCrvJL3.1457622783950)
 
 
 ### Ominaisuuteen liittyvät toiminnalliset vaatimukset
