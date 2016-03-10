@@ -16,7 +16,8 @@ Käyttäjä voi määritellä lemmikin ruokinnan tapahtuvan automaattisesti halu
 ### Käyttöliittymänäkymä/mock
 
 [![](https://github.com/K2961/Ohjelmistokehitys/blob/master/Pet%20Capsule%20Mock.PNG)](https://www.fluidui.com/editor/live/preview/p_rUUvusUbSixTtJIfrtJdcUl0GTCrvJL3.1457622783950)
-*_Paina kuvaa nähdäksesi interaktiivisen version.
+
+* _Paina kuvaa nähdäksesi interaktiivisen version.
 
 
 ### Ominaisuuteen liittyvät toiminnalliset vaatimukset
