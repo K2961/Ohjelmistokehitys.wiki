@@ -1,8 +1,6 @@
 ## Lisälaitteen ohjaus: Käyttäminen
 
-Yleiskuvaus	Kuvataan lyhyesti mikä on käyttötapauksen tarkoitus/ tehtävä. 
-Esim. Käyttäjä lisää, muuttaa tai poistaa tietoja
-
+Käyttäjä pystyy lisäämään ja poistamaan tietoja Pet Capsulen kotisivuilta. Käyttäjätunnuksien kanssa kirjautuessa sisään työkaluvalikosta voi muuttaa käyttäjätietoja niin halutessaan.
 ## Kuva
 
 ![](https://upload.wikimedia.org/wikipedia/commons/thumb/9/9d/Edit_an_article.svg/261px-Edit_an_article.svg.png)
