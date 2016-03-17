@@ -32,6 +32,8 @@ Näitä käyttötapauksia voidaan tarvittaessa käyttää hyväksyntätesteinä 
 
 * Käyttäjä näkee sillä hetkellä kuuluvan radiokanavan taajuuden.
 * Käyttäjä saa ilmoituksen, mikäli kanava ei kuulu kunnolla.
+* Käyttäjä voi etsiä radiokanavia.
+* Käyttäjä voi tallentaa radiokanavia laitteen muistiin. 
 
 ### Ominaisuuteen liittyvät rajaukset
 
