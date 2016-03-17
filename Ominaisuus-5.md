@@ -33,18 +33,8 @@ Näitä käyttötapauksia voidaan tarvittaessa käyttää hyväksyntätesteinä 
 
 ### Ominaisuuteen liittyvät rajaukset
 
-* Tervehdysviestin muodon on noudatettava standardia ZZZ123.1
+* Radion kuuluvuus riippuu PetCapsule-yksikön sijainnista ja radiosignaalin voimakkuudesta.
 
 ### Testauksessa huomioitavaa:
 
 * Käyttäjäpalaute on otettava huomioon mahdollisimman aikaisessa vaiheessa
-* 
-
-
-### Aikataulu/Roadmap
-
-
-
-
-
-
