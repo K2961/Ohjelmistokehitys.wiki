@@ -28,8 +28,6 @@ Ryhmä K4
 
 ### Sidosryhmät (Stakeholders)
 
-![](https://www.lucidchart.com/publicSegments/view/eb3f56dc-54a8-4eeb-8d76-559cacad512e/image.png)
-
 Sidosryhmät
 
 
@@ -41,6 +39,7 @@ Tunnistetut asiakasprofiilit
 
 ## Sidosryhmäkartta (Stakeholder map)
 
+![](https://www.lucidchart.com/publicSegments/view/eb3f56dc-54a8-4eeb-8d76-559cacad512e/image.png)
 
 ## Yleinen palvelun asiakaspolku (General Customer Journey)
 
