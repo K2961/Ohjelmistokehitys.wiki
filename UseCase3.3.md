@@ -1,15 +1,14 @@
 ## Lisälaitteen ohjaus: Käyttäminen
 
-Käyttäjä pystyy lisäämään ja poistamaan tietoja Pet Capsulen kotisivuilta. Käyttäjätunnuksien kanssa kirjautuessa sisään työkaluvalikosta voi muuttaa käyttäjätietoja niin halutessaan.
+Käyttäjä pystyy käyttämään Pet Capsulea sekä laitteen lisälaitteita Pet Capsule ohjelman nappeja painelemalla.
 ## Kuva
 
 ![](https://www.lucidchart.com/publicSegments/view/351fb244-adfb-421b-a682-7fa78d8a5743/image.png)
 
-Alkuperäinen lähde: wikipedia.org
 
-###Laatija	Kirjataan laatijan nimi.
+###Laatija	K2961
 
-  * Päiväys / Versio	Kirjataan laatimispäivä ja versio.
+  * 17.3.2016 / Versio	Kirjataan laatimispäivä ja versio.
   * Prosessi	Kuvataan mihin prosessiin käyttötapaus kuuluu.
   * Esim. Asiakastietojen käsittelyprosessi.
 	
