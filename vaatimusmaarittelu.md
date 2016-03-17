@@ -64,61 +64,15 @@ Ryhmä K4
 
 ## Tärkeimmät piirteet/ominaisuudet (Features)
 
-### [Ominaisuus 1 - Videopuhelu](https://github.com/K2961/Ohjelmistokehitys/wiki/Ominaisuus-1)
-
-Vaatimukset
-* Nopea yhteyden muodostus (alle 1s)
-* FullHD -kuvanlaatu
-
-### [Ominaisuus 2 - Ruokinta](https://github.com/K2961/Ohjelmistokehitys/wiki/Ominaisuus-2)
-
-Vaatimukset
-* Ruoan määrän seuranta
-* Automaattinen ruokinta käyttäjän asettamina ajankohtina
-* Ei saa jumittua (luukku toimii aktiivisesti painovoimaa vastaan)
-
-### [Ominaisuus 3 - Robottiharja (pesupalvelu)](https://github.com/K2961/Ohjelmistokehitys/wiki/Ominaisuus-3)
-
-Vaatimukset
-* Säädettävä voimankäyttö
-
-### [Ominaisuus 4 - Ilmastointi](https://github.com/K2961/Ohjelmistokehitys/wiki/Ominaisuus-4)
-
-Vaatimukset
-* Lämpötilan säätö puolen Celsius-asteen tarkkuudella
-* Käyttäjä voi valita yksikköjärjestelmän
-
-### [Ominaisuus 5 - Radio](https://github.com/K2961/Ohjelmistokehitys/wiki/Ominaisuus-5)
-
-Vaatimukset
-* Käyttäjä näkee sillä hetkellä kuuluvan radiokanavan taajuuden.
-* Käyttäjä saa ilmoituksen, mikäli kanava ei kuulu kunnolla.
-* Käyttäjä voi etsiä radiokanavia. 
-* Käyttäjä voi tallentaa radiokanavia laitteen muistiin. 
-
-### [Ominaisuus 6 - Videovalvonta](https://github.com/K2961/Ohjelmistokehitys/wiki/Ominaisuus-6)
-
-Vaatimukset
-* _
-* _
-
-### [Ominaisuus 7 - Aromaterapia (hajusteet)](https://github.com/K2961/Ohjelmistokehitys/wiki/Ominaisuus-7)
-
-Vaatimukset
-* _
-* _
-
-### [Ominaisuus 8 - Verkkopalvelu](https://github.com/K2961/Ohjelmistokehitys/wiki/Ominaisuus-8)
-
-Vaatimukset
-* _
-* _
-
-### [Ominaisuus 9 - Leikittäjä](https://github.com/K2961/Ohjelmistokehitys/wiki/Ominaisuus-9)
-
-Vaatimukset
-* _
-* _
+* [Ominaisuus 1 - Videopuhelu](https://github.com/K2961/Ohjelmistokehitys/wiki/Ominaisuus-1)
+* [Ominaisuus 2 - Ruokinta](https://github.com/K2961/Ohjelmistokehitys/wiki/Ominaisuus-2)
+* [Ominaisuus 3 - Robottiharja (pesupalvelu)](https://github.com/K2961/Ohjelmistokehitys/wiki/Ominaisuus-3)
+* [Ominaisuus 4 - Ilmastointi](https://github.com/K2961/Ohjelmistokehitys/wiki/Ominaisuus-4)
+* [Ominaisuus 5 - Radio](https://github.com/K2961/Ohjelmistokehitys/wiki/Ominaisuus-5)
+* [Ominaisuus 6 - Videovalvonta](https://github.com/K2961/Ohjelmistokehitys/wiki/Ominaisuus-6)
+* [Ominaisuus 7 - Aromaterapia (hajusteet)](https://github.com/K2961/Ohjelmistokehitys/wiki/Ominaisuus-7)
+* [Ominaisuus 8 - Verkkopalvelu](https://github.com/K2961/Ohjelmistokehitys/wiki/Ominaisuus-8)
+* [Ominaisuus 9 - Leikittäjä](https://github.com/K2961/Ohjelmistokehitys/wiki/Ominaisuus-9)
 
 
 ## Käyttötapaukset
