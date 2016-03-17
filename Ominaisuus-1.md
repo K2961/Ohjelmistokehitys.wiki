@@ -18,8 +18,10 @@ Näitä käyttötapauksia voidaan tarvittaessa käyttää hyväksyntätesteinä 
 
 ### Alustavat käyttäjätarinat (User Storys)
 
-* Käyttäjänä haluan ihailla elukkaa teräväpiirtoisena.
-* Käyttäjänä haluan, ettei puhelun muodostumiseen mene sekuntia kauempaa.
+* _Käyttäjänä haluan ihailla elukkaa teräväpiirtoisena._
+* _Käyttäjänä haluan, ettei puhelun muodostumiseen mene sekuntia kauempaa._
+* _Käyttäjänä haluan olla yhteydessä moneen eri elukkaan._
+* _Käyttäjänä haluan siirtyä nopeasti yhdestä ominaisuudesta toiseen._
 
 ### Käyttöliittymänäkymä/mock
 
