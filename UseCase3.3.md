@@ -3,7 +3,7 @@
 Käyttäjä pystyy käyttämään Pet Capsulea sekä laitteen lisälaitteita Pet Capsule ohjelman nappeja painelemalla.
 ## Kuva
 
-![](https://www.lucidchart.com/publicSegments/view/351fb244-adfb-421b-a682-7fa78d8a5743/image.png)
+![](https://raw.githubusercontent.com/K2961/Ohjelmistokehitys/master/Lis%C3%A4laitteen%20k%C3%A4ytt%C3%A4minen.png)
 
 
 ###Laatija	K2961
