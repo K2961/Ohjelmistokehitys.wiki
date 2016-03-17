@@ -3,7 +3,7 @@
 Käyttäjä pystyy lisäämään ja poistamaan tietoja Pet Capsulen kotisivuilta. Käyttäjätunnuksien kanssa kirjautuessa sisään työkaluvalikosta voi muuttaa käyttäjätietoja niin halutessaan.
 ## Kuva
 
-![](https://www.lucidchart.com/publicSegments/view/29283a96-2011-4d9e-91be-79f4d0c927a5/image.png)
+![](https://www.lucidchart.com/publicSegments/view/351fb244-adfb-421b-a682-7fa78d8a5743/image.png)
 
 Alkuperäinen lähde: wikipedia.org
 
