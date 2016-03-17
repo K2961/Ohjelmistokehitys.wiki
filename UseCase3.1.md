@@ -4,7 +4,7 @@ Käyttäjä pääsee käyttämään lisälaitteita rekisteröinti ja henkilötie
 
 ## Kuva
 
-![](https://www.lucidchart.com/publicSegments/view/4fa29357-3e8a-42a2-8965-82ebfca557a0/image.png)
+![](https://raw.githubusercontent.com/K2961/Ohjelmistokehitys/master/Lis%C3%A4laitteen%20tunnistaminen.png)
 
 
 ###Laatija: K2961.
