@@ -8,52 +8,43 @@ Käyttäjä pystyy käyttämään Pet Capsulea sekä laitteen lisälaitteita Pet
 
 ###Laatija	K2961
 
-  * 17.3.2016 / Versio	Kirjataan laatimispäivä ja versio.
-  * Prosessi	Kuvataan mihin prosessiin käyttötapaus kuuluu.
-  * Esim. Asiakastietojen käsittelyprosessi.
+  * 17.3.2016 / 0.1
+  * Persoona 1 käyttäjä
 	
-### Käyttäjäroolit	Kuvataan käyttötapauksen käyttäjäroolit	Roolin oikeudet
-
-  * rooli 1	esim. käsittelijä	Luku- ja kirjoitusoikeudet
-  * rooli 2	esim. toinen järjestelmä	Luku- ja kirjoitusoikeudet
-  * rooli 3	esim. pääkäyttäjä	Kaikki oikeudet
-
 ### Esitiedot/ehdot	
 
-  * Kuvataan käyttötapauksen esiehdot, kuten esim. mitä järjestelmä tietää, mitä tietoja järjestelmä tarvitsee, mitä pitää olla tehtynä, mitä käyttötapaus olettaa, missä tilassa järjestelmä on, jotta käyttötapaus voidaan suorittaa. 	
-  * Esim. Käsittelijä on kirjautunut järjestelmään omilla tunnuksillaan. Käsittelijä on syöttänyt asiakasnumeron järjestelmään. Järjestelmä on hakenut asiakkaan tiedot asiakastietokannasta ja avannut ne käsittelijälle.
+  * PetCapsule on koottu ja toimintavalmiudessa.
+  * Käyttäjä on tehnyt käyttäjätunnukset PetCapsulen verkkosivuilla.
+  * Käyttäjä on rekisteröinyt PetCapsulen sekä lisälaitteet.
+  * Käyttäjä on ladannut PetCapsuleohjelman älypuhelimeen tai tietokoneelle.
+  * Käyttäjä on valmis käyttämään ohjelman toimintoja.
 
 ### Käyttötapauksen kuvaus
 
-  * 1	Esim. Käsittelijä syöttää ja tallentaa asiakkaan uudet osoitetiedot järjestelmään.
-  * 2	Esim. Järjestelmä tarkistaa osoitetietojen oikeellisuuden (muodollinen tarkistus).
-  * 3	Esim.Järjestelmä hakee yleisrekisterijärjestelmästä (esim VTJ) asiakkaan osoitetiedot. Järjestelmä vertailee osoitetietoja.
-(P1)
-  * 4	Esim. Järjestelmä tallentaa hyväksytyt osoitetiedot kantaan ja ilmoittaa käyttäjälle tietojen tallennuksen onnistumisesta.
-  * 5	
-
+  * 1 Käyttäjä avaa ohjelman.
+  * 2 Ohjelma tarkistaa käyttäjätunnuksen aitouden ja käyttöoikeudet sekä rekisteröintitiedot.(P1)
+  * 3 Ohjelma yhdistää automaattisesti viimeksi rekisteröityyn PetCapsule lisälaitteeseen.(P2)
+  * 4 Käyttäjä voi valita mitä laitteen toimintoa käyttää.
+  * 5 Käyttäjä valitsee ruokinta lisälaitteen, asettaa ruokinta-ajat lemmikkiä varten.
+  * 6 Käyttäjä käy katsomassa videopuhelun avulla syökö lemmikki ruokansa.
+  * 7 Käyttäjä on tyytyväinen ja sammuttaa ohjelman.
+   
 ### Poikkeukset
  
-   * P1	
+P1 Käyttäjätunnuksen todentamisen epäonnistuessa ilmoitetaan käyttäjää ottamaan yhteys tukeen, sekä kirjataan tietokantaan virheraportti myöhempää vianmääritystä varten.
 
-Esim. P1 Järjestelmä ilmoittaa käyttäjälle, että tiedoissa on eroja. Järjestelmä näyttää käyttäjän syöttämät ja yleisrekisterijärjestelmästä saadut tiedot rinnakkain käsittelijän ruudulla.
-HUOM! Poikkeukset numeroidaan ja kukin sijoitetaan omaan ”lokeroon” ”, jotta niihin voidaan viitata tekstikuvauksesta.(Esim. P1) 
-Poikkeukseen kirjoitetaan vain poikkeus, ei tilannetta/käsittelysääntöä, joka johtaa poikkeukseen, ne on kirjoitettu tekstikuvaukseen tai tarvittaessa käsittelysääntöön. 
-
-Oletusarvoisesti käyttötapauksen suoritus keskeytyy poikkeukseen. Jos ei, siitä on mainittava.
-
-  * P2	
+P2 Ohjelma ei yhdistä automaattisesti viimeisimpään lisälaitteeseen. Ohjelma kehottaa ottamaan yhteyttä tukeen tai neuvoo miten yhdistää manuaalisesti.
 	
 ### Lopputulos	
 
-Kuvataan mikä on käyttötapauksen lopputulos. Esim. Asiakkaan tietoja on päivitetty. Tiedot on tallennettu tietokantaan. Asiakkaalle on lähetetty vahvistus tietojen päivittämisestä.
-Muut vaatimukset v1	Kuvataan mitä muita vaatimuksia käyttötapaukselle asetetaan toiminnallisten vaatimusten lisäksi.
-Esim. Asiakastietojen haku perustietorekisteristä ei saa kestää yli 25sek.
-v2	
-v3	
+Käyttäjä on saanut asetettua ruokinta-ajat sekä ruokittua lemmikin. Käyttäjä näki myös video puhelun kautta, että lemmikki söi ruokaansa.
+
+Muut vaatimukset 
+    v1 Ohjelman pitää toimia kaikilla käyttöjärjestelmillä niin älypuhelimessa kuin tietokoneella.
+    v2 Ohjelman täytyy vastata max. 5 sek käyttäjän näppäimen painamisesta.
+    v3 Ohjelman täytyy lähettää ilmoitus, kun lemmikin ruokinta-aika on lähellä.
+
 
 ### Käyttötiheys	Kuvataan, kuinka usein käyttötapausta suoritetaan..
 
-Esim. Muutoksia tehdään n.100/päivässä
-
-### Muuta	Kuvataan muita käyttötapaukseen liittyviä oleellisia tietoja, kuten avoimia asioita, viittauksia käytettäviin koodistoihin jne.
+Niin usein kuin käyttäjä haluaa.
