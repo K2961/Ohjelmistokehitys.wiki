@@ -5,7 +5,7 @@
 
 ### Kuvaus
 
-Sed non nisi id ligula interdum mattis. Fusce vel ullamcorper nunc. Nulla pharetra dui ut enim semper semper. Aenean ut leo tortor. Fusce felis nibh, malesuada vitae nibh at, rhoncus feugiat leo. Nam vehicula vitae ligula vitae condimentum. Ut maximus metus nec lorem ultrices elementum.
+Pet Capsulessa tulee mukana ilmastointi, jotta elukalle voidaan luoda mukavat oltavat säällä kuin säällä.
 
 
 ### Käyttötapaukset (Use Cases)
@@ -19,7 +19,7 @@ Täitä käyttötapauksia voidaan tarvittaessa käyttää hyväksyntätesteinä 
 ### Alustavat käyttäjätarinat (User Storys)
 
 * _Käyttäjänä haluan voida luoda elukalle sopivan ilmaston._
-#3
+
 
 ### Käyttöliittymänäkymä/mock
 
