@@ -26,9 +26,9 @@ Ryhmä K4
 
 ## Palvelun/ohjelmiston tunnistetut sidosryhmät ja asiakkaat (Stakeholders and customers) 
 
-### Sidosryhmät (Stakeholders)
+## Sidosryhmät (Stakeholders)
 
-## Asiakasprofiilit (Customer Profiles)
+### Asiakasprofiilit (Customer Profiles)
 
 * Asiakas 1, Jarno Purnu, projektimyyjä, Muurame 
 * Asiakas 2, Olga Tammimäki, opiskelija, Petäjävesi 
@@ -40,7 +40,7 @@ Ryhmä K4
 
 [Asikasprofiilien esittely](https://github.com/JAMK-IT/TT0S0100-software-desing-and-testing/blob/master/esimerkki-asiakasprofiilit.md)
 
-## Sidosryhmäkartta (Stakeholder map)
+### Sidosryhmäkartta (Stakeholder map)
 
 ![](https://www.lucidchart.com/publicSegments/view/eb3f56dc-54a8-4eeb-8d76-559cacad512e/image.png)
 
