@@ -5,13 +5,12 @@
 
 ### Kuvaus
 
-Käyttäjä voi määritellä lemmikin ruokinnan tapahtuvan automaattisesti haluaminaan ajankohtina sekä seurata etätänä automaatissa olevaa ruoan määrää.
+Käyttäjä voi määritellä lemmikin ruokinnan tapahtuvan automaattisesti haluaminaan ajankohtina sekä seurata etänä automaatissa olevaa ruoan määrää.
 
 ### Alustavat käyttäjätarinat (User Storys)
 
-* _Käyttäjänä haluan, että lorem ipsum on näkyvillä koko käytön ajan, koska se tuo minulle turvallisen olon_
-* _Ylläpitäjänä haluan, että tervehdysviesti on vaihdettavissa, koska se virkistää työntekoa!_
-#3
+* _Käyttäjänä haluan, että lemmikkini ruoan määrä on näkyvillä koko käytön ajan, koska se tuo minulle turvallisen olon
+* _Käyttäjänä haluan nähdä, että lemmikkini syö ruokaa sitä annettaessa.
 
 ### Käyttöliittymänäkymä/mock
 
