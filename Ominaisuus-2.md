@@ -29,13 +29,12 @@ Käyttäjä voi määritellä lemmikin ruokinnan tapahtuvan automaattisesti halu
 
 ### Ominaisuuteen liittyvät rajaukset
 
-* Tervehdysviestin muodon on noudatettava standardia ZZZ123.1
+* Eläintä ei voi ruokkia liikaa.
 
 
 ### Testauksessa huomioitavaa:
 
 * Käyttäjäpalaute on otettava huomioon mahdollisimman aikaisessa vaiheessa
-* 
 
 
 ### Aikataulu/Roadmap
