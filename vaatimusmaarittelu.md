@@ -91,6 +91,8 @@ Vaatimukset
 Vaatimukset
 * Käyttäjä näkee sillä hetkellä kuuluvan radiokanavan taajuuden.
 * Käyttäjä saa ilmoituksen, mikäli kanava ei kuulu kunnolla.
+* Käyttäjä voi etsiä radiokanavia. 
+* Käyttäjä voi tallentaa radiokanavia laitteen muistiin. 
 
 ### [Ominaisuus 6 - Videovalvonta](https://github.com/K2961/Ohjelmistokehitys/wiki/Ominaisuus-6)
 
