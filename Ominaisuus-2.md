@@ -9,8 +9,8 @@ Käyttäjä voi määritellä lemmikin ruokinnan tapahtuvan automaattisesti halu
 
 ### Alustavat käyttäjätarinat (User Storys)
 
-* _Käyttäjänä haluan, että lemmikkini ruoan määrä on näkyvillä koko käytön ajan, koska se tuo minulle turvallisen olon
-* _Käyttäjänä haluan nähdä, että lemmikkini syö ruokaa sitä annettaessa.
+* Käyttäjänä haluan, että lemmikkini ruoan määrä on näkyvillä koko käytön ajan, koska se tuo minulle turvallisen olon
+* Käyttäjänä haluan nähdä, että lemmikkini syö ruokaa sitä annettaessa.
 
 ### Käyttöliittymänäkymä/mock
 
