@@ -6,7 +6,7 @@
 
 ## Kuva
 
-![](https://www.lucidchart.com/publicSegments/view/f13c6fe9-9c8d-4d77-9a64-8d12fddde5a6/image.png)
+![](https://raw.githubusercontent.com/K2961/Ohjelmistokehitys/master/Lis%C3%A4laitteeseen%20yhdist%C3%A4minen.png)
 
 ###Laatija	K2961
 
