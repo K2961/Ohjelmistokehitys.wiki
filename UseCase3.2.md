@@ -43,7 +43,8 @@
 	
 ### Lopputulos	
 
-Kuvataan mikä on käyttötapauksen lopputulos. Esim. Asiakkaan tietoja on päivitetty. Tiedot on tallennettu tietokantaan. Asiakkaalle on lähetetty vahvistus tietojen päivittämisestä.
+Laitteet on rekisteröity ja ne on yhdistetty tällä hetkellä käytettävään Pet Capsule laitteeseen.
+
 Muut vaatimukset 
 * v1 Ohjelman pitää toimia kaikilla käyttöjärjestelmillä niin älypuhelimessa kuin tietokoneella.
 * v2 Ohjelman täytyy vastata max. 5 sek käyttäjän näppäimen painamisesta.
