@@ -1,6 +1,6 @@
 # Ominaisuus Ruokinta
 
-* Ominaisuuden vastuuhenkilö: karppa1
+* Ominaisuuden vastuuhenkilö: karppa1, mockup vastuussa: K2961
 * Status (Ehdotus)
 
 ### Kuvaus
