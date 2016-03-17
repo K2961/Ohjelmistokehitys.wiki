@@ -49,6 +49,20 @@ Ryhmä K4
 
 ## Palvelun osa-aluejako (Service Domain areas)
 
+Käyttöliittymäversiot:
+
+* Työpöytäversio
+* Mobiiliversio
+* Kenttäversio
+
+Ohjelmiston osa-alueita:
+
+* Hallintapaneeli
+* Tietokanta-palvelut
+* Käyttöliittymät
+* Autentikointi
+* Laskutus
+
 
 ## Tärkeimmät asiakaspolut (Customer Journey Maps) valituiden asiakasprofiilien näkökulmasta
 
