@@ -28,14 +28,9 @@ Ryhmä K4
 
 ### Sidosryhmät (Stakeholders)
 
-Sidosryhmät
-
-
-Tunnistetut asiakasprofiilit 
-
-
 ## Asiakasprofiilit (Customer Profiles)
 
+[Asikasprofiilien esittely](https://github.com/JAMK-IT/TT0S0100-software-desing-and-testing/blob/master/esimerkki-asiakasprofiilit.md)
 
 ## Sidosryhmäkartta (Stakeholder map)
 
