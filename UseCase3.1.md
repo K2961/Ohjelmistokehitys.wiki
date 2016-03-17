@@ -6,6 +6,8 @@ Käyttäjä pääsee käyttämään lisälaitteita rekisteröinti ja henkilötie
 
 ![](https://raw.githubusercontent.com/K2961/Ohjelmistokehitys/master/Lis%C3%A4laitteen%20tunnistaminen.png)
 
+![](https://raw.githubusercontent.com/K2961/Ohjelmistokehitys/master/Lis%C3%A4laitteen%20tunnistaminen%20UML%20sequence.png)
+
 
 ###Laatija: K2961.
 
