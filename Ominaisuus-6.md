@@ -5,7 +5,7 @@
 
 ### Kuvaus
 
-Sed non nisi id ligula interdum mattis. Fusce vel ullamcorper nunc. Nulla pharetra dui ut enim semper semper. Aenean ut leo tortor. Fusce felis nibh, malesuada vitae nibh at, rhoncus feugiat leo. Nam vehicula vitae ligula vitae condimentum. Ut maximus metus nec lorem ultrices elementum.
+Tallentava videokamera, joka valvoo, että elukalla on kaikki hyvin. Jos kaikki ei ole hyvin niin kapseli lähettää viestiä käyttäjälle. Ominaisuuden voi kytkeä pois käytöstä jos haluaa antaa elukalle yksityisyyttä.
 
 
 ### Käyttötapaukset (Use Cases)
