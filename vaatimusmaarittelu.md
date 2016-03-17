@@ -30,6 +30,14 @@ Ryhmä K4
 
 ## Asiakasprofiilit (Customer Profiles)
 
+* Asiakas 1, Jarno Purnu, projektimyyjä, Muurame 
+* Asiakas 2, Olga Tammimäki, opiskelija, Petäjävesi 
+* Asiakas 3, Simo Selin, erityisasiantuntija, asuinpaikka tuntematon 
+* Asiakas 4, Matias Moilanen, Duunari, asuinpaikka tuntematon 
+* Asiakas 5, Maija Laatikka, tilapalveluasiantuntija, Jyväskylä 
+* Asiakas 6, Eliisa Avanto, eläkeläinen, asuinpaikka tuntematon 
+* Asiakas 7, Mauri "Sad Frog" L****n, opiskelija, asuinpaikka tuntematon 
+
 [Asikasprofiilien esittely](https://github.com/JAMK-IT/TT0S0100-software-desing-and-testing/blob/master/esimerkki-asiakasprofiilit.md)
 
 ## Sidosryhmäkartta (Stakeholder map)
