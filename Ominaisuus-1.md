@@ -24,6 +24,7 @@ Näitä käyttötapauksia voidaan tarvittaessa käyttää hyväksyntätesteinä 
 ### Käyttöliittymänäkymä/mock
 
 ![](https://github.com/K2961/Ohjelmistokehitys/blob/master/Puhelu%20mock.PNG)
+
 [Linkki interaktiiviseen versioon](https://www.fluidui.com/editor/live/preview/p_8LMhMOA96Z3DH0a3BSlEGpitF4JyUWab.1458223919886)
 
 ### Ominaisuuteen liittyvät toiminnalliset vaatimukset
