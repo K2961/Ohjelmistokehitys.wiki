@@ -31,6 +31,7 @@ Näitä käyttötapauksia voidaan tarvittaessa käyttää hyväksyntätesteinä 
 
 ### Ominaisuuteen liittyvät toiminnalliset vaatimukset
 
+* Käyttäjän on kyettävä soittaa monelle eri elukkalle.
 * Kameran on voitava seurata elukkaa.
 * Näytön on oltava näkyvässä paikassa.
 * Kapselin on voitava ilmoittaa elukalle puhelusta.
