@@ -7,9 +7,9 @@ Esim. Käyttäjä lisää, muuttaa tai poistaa tietoja
 
 ![](https://www.lucidchart.com/publicSegments/view/54f6f4d5-f550-4cc9-9a8c-a0704ad88056/image.png)
 
-###Laatija	Kirjataan laatijan nimi.
+###Laatija	VilRan.
 
-  * Päiväys / Versio	Kirjataan laatimispäivä ja versio.
+  * 4.2.2016 / v0.1 
   * Prosessi	Kuvataan mihin prosessiin käyttötapaus kuuluu.
   * Esim. Asiakastietojen käsittelyprosessi.
 	
@@ -36,7 +36,7 @@ Esim. Käyttäjä lisää, muuttaa tai poistaa tietoja
 Puhelu alkaa.
 
 ### Käyttötiheys
-Nollasta useaan kertaan, riippuu täysin käyttäjästä ja tämän aikataulusta.
+Nollasta useaan kertaan päivässä, riippuu täysin käyttäjästä ja tämän aikataulusta.
 
 ### Muuta
 
