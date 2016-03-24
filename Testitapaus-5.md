@@ -1,14 +1,8 @@
-### Testitapaus ID  : TCID1234
+### Testitapaus ID  : Testitapaus 5
 
-  * Testitapauksen suunnittelija: NarsuMan
+  * Testitapauksen suunnittelija: K2961
   * Testitapauksen hyväksyjä: Tarhytti
-  * Luontipvm : 26.06.2015
-
-### Päivityshistoria
-
-* versio 1.1 - 22.03.2016 - Tarhytti - pohjaan tehty kosmeettisia muutoksia
-* versio 1.0 - 24.12.2015 - Tarhytti - testitapaus hyväksytty
-* versio 0.1 - 26.06.2015 - Narsuman - testitapaus luotu
+  * Luontipvm : 24.03.2016
 
 ### Testin kuvaus
 
