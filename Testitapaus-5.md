@@ -6,43 +6,50 @@
 
 ### Testin kuvaus
 
-esim: Tarkista että kirjautumiseen kuluva aika ei ylitä 3 sekunnin rajaa alle palvelun ollessa kuormitettu alle 80 % 
+Testataan radio lisälaitteen käyttöä PetCapsule ohjelmassa:
+Käyttäjä näkee sillä hetkellä kuuluvan radiokanavan taajuuden.
+Käyttäjä saa ilmoituksen, mikäli kanava ei kuulu kunnolla.
+Käyttäjä voi etsiä radiokanavia.
+Käyttäjä voi tallentaa radiokanavia laitteen muistiin.
+
 
 ### Testin tavoite
 
-esim: Tarkistetaan, että palvelun kuormitusaste ei vaikuta liiaksi kirjautumiseen käytettävään aikaan. Kirjatuminen testataan palvelun ollessa eri kuormitusasteilla. Mittaus tehdään käyttäjärajapinnasta.
+
+Tarkistetaan, että käyttäjä näkee sillä hetkellä kuuluvan radiokanavan taajuuden ja käyttäjä saa ilmoituksen, mikäli kanava ei kuulu kunnolla. Tarkistetaan, että käyttäjän radiokanavien etsintä onnistuu ja käyttäjä voi tallentaa radiokanavia laitteen muistiin.
+
 
 ### Linkit
 
-  * Vaatimus: [REQID10202]() Asiakkaan kirjautumispyyntö palveluun saa kestää normaalisti korkeintaan (3) sekuntia   
-  * Käyttötapaus: [UC12345]()
-  * Ominaisuus: [XXXXX]()
+  * Ominaisuus: [Ominaisuus 5](https://github.com/K2961/Ohjelmistokehitys/wiki/Ominaisuus-5)
 
 ### Alkutilanne (Pre-state): 
 
-esim: Palvelu saavutettavissa, Kuormitusgeneraattori asennettu, kirjautumistunnus luotu, ajanmittaus mahdollista
+Palvelu saatavissa, Ohjelma asennettu älypuhelimeen, Kirjauduttu testitunnuksilla ohjelmaan.
 
 ### Testiaskeleet (Test Steps)
 
-esim
-Toista seuraavat testiaskeleet palvelun kuormitusasteilla 30%, 50% ja 80%
- 1. Aseta palvelun kuormitus
- 2. Mittaa kirjaantumiseen kuluva aika
- 3. Kirjaudu ulos palvelusta
+Toistetaan 3 päivän ajan 10 hengen testiryhmällä.
+
+ 1. Avataan radio lisälaitteen asetusikkuna
+ 2. Katsotaan näkyykö taajuus selkeästi käyttäjälle.
+ 3. Ilmoittaako laite, jos kuuluvuudessa on häiriötä.
+ 4. Voiko käyttäjä etsiä radiokanavia.
+ 5. Voiko käyttäjä tallentaa radiokanavia laitteen muistiin
+ 6. Kirjaudutaan ulos ja sammutetaan ohjelma.
+
 
 ### Huomioitava testin aikana
 
-esim
- * *Huomioi:* esim. Kirjautumisen aikana näyttö ei välky
- * *Huomioi:* esim. Lokalisaatio ja kellon aika ovat samat kuin käyttäjän aiemin valitsemat.
- * *Huomioi:* esim. Tervetuloviesti ilmestyy välittömästi (alle 1s)
+
+ * *Huomioi:* Kuuluvuuden ollessa huono laite ilmoittaa siitä käyttäjälle.
+ * *Huomioi:* Radiokanava on sama kuin käyttäjän aiemin valitsema ennen laitteen sammuttamista.
 
 ### Testin lopputilanne (End-State)
 
-esim.
- - Jokainen kirjaantuminen onnistui
+Kaikki toiminnot toimivat.
 
 ### Testin "tuomio"/tulos (Pass/Fail Criteria):
 
-PASS Kirjaantumiseen kului aikaa =< 3 sekuntia
-FAIL Kirjaantumiseen kului aikaa  > 3 sekuntia
+PASS Kaikki toimi hyvin.
+FAIL Muutama toiminto ei toimi/ ei toimi mikään.
