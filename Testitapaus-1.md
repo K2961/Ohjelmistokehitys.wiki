@@ -19,8 +19,8 @@ Estää kärsimättömän käyttäjän raivostuminen puhelun muodostamisen aikan
 ### Linkit
 
   * Vaatimus: [REQID10202]()   
-  * Käyttötapaus: [UC12345]()
-  * Ominaisuus: [XXXXX]()
+  * Käyttötapaus: [UC2.1](https://github.com/K2961/Ohjelmistokehitys/wiki/UseCase2.1)
+  * Ominaisuus: [Videopuhelu](https://github.com/K2961/Ohjelmistokehitys/wiki/Ominaisuus-1)
 
 ### Alkutilanne (Pre-state): 
 
