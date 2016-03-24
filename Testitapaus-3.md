@@ -43,4 +43,5 @@ Palvelu saavutettavissa, kirjautuminen tehty onnistuneesti, harjan käyttö mahd
 ### Testin "tuomio"/tulos (Pass/Fail Criteria):
 
 PASS Kuivaharjauksen yhteydessä ei tullut vettä/pesunestettä ja märkäharjauksen yhteydessä tuli vettä/pesunestettä
+
 FAIL Kuivaharjauksen yhteydessä tuli vettä/pesunestettä ja märkäharjauksen yhteydessä ei tullut vettä/pesunestettä
