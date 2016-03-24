@@ -1,1 +1,1 @@
-Welcome to the Ohjelmistokehitys wiki!
+[Vaatimusmäärittely](https://github.com/K2961/Ohjelmistokehitys/wiki/vaatimusmaarittelu)
