@@ -1,7 +1,6 @@
 ## Puhelu
 
-Yleiskuvaus	Kuvataan lyhyesti mikä on käyttötapauksen tarkoitus/ tehtävä. 
-Esim. Käyttäjä lisää, muuttaa tai poistaa tietoja
+Videopuhelu käyttäjän ja lemmikin välillä.
 
 ## Kuva
 
@@ -9,9 +8,9 @@ Esim. Käyttäjä lisää, muuttaa tai poistaa tietoja
 
 Alkuperäinen lähde: wikipedia.org
 
-###Laatija	Kirjataan laatijan nimi.
+###Laatija	VilRan.
 
-  * Päiväys / Versio	Kirjataan laatimispäivä ja versio.
+  * 4.2.2016 / v0.1
   * Prosessi	Kuvataan mihin prosessiin käyttötapaus kuuluu.
   * Esim. Asiakastietojen käsittelyprosessi.
 	
@@ -35,7 +34,7 @@ Alkuperäinen lähde: wikipedia.org
 Käyttäjä ja/tai lemmikki ovat tyytyväisiä
 
 ### Käyttötiheys
-Aina kun puhelu muodostetaan.
+Enintään kerran puhelun muodostumista kohti.
 
 ### Muuta
 
