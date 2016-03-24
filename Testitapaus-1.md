@@ -29,8 +29,8 @@ Käyttäjä on ohjelman puhelinluettelossa.
 ### Testiaskeleet (Test Steps)
 
 1. Jokaiselle elukalle puhelinluettelossa...
-  1.1. Paina elukan nimeä
-  1.2. Mittaa puhelun muodostumiseen kuluva aika
+  * Paina elukan nimeä
+  * Mittaa puhelun muodostumiseen kuluva aika
 
 ### Huomioitava testin aikana
 
