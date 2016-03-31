@@ -44,9 +44,6 @@ Ryhmä K4
 
 ![](https://www.lucidchart.com/publicSegments/view/eb3f56dc-54a8-4eeb-8d76-559cacad512e/image.png)
 
-## Yleinen palvelun asiakaspolku (General Customer Journey)
-
-
 ## Palvelun osa-aluejako (Service Domain areas)
 
 Käyttöliittymäversiot:
@@ -106,35 +103,14 @@ Ohjelmiston osa-alueita:
 * [[Käyttötapaus 3.2 - Lisälaite yhteyden muodostus|UseCase3.2]]
 * [[Käyttötapaus 3.3 - Lisälaitteen käyttäminen|UseCase3.3]]
 
-## Riskit  (Risks)
 
+## Riskit  (Risks)
 
 ## Yleiset vaatimukset (Functional Requirements)
 
-
 ## Tunnistetut toiminnnalliset vaatimukset (Functional Requirements)
 
-
 ## Tunnistetut laadulliset /ei-toiminnalliset vaatimukset (Non-Functional Requirements)
-
-
-### Käytettävyys
-
-# Käyttöliittymä prototyyppi
-
-### Prototyypin esittely
-
-## Palvelun/ohjelmiston arkkitehtuuri
-
-
-### Luokkaehdokkaat (Class proposal)
-
-### Luokkamalli (Class Diagram)
-
-### Toiminta kuvaus (Sequence Diagram)
-
-### Sijoittelunäkymä (Deployment diagram
-
 
 ## Riskiperustainen esi-testaussuunnitelma
 
@@ -147,6 +123,3 @@ Ohjelmiston osa-alueita:
 ## Standardit ja lähteet
 
 # Lähteet
-
-
-
