@@ -72,7 +72,7 @@ Ohjelmiston osa-alueita:
 * [[Ominaisuus 5 - Radio|Ominaisuus 5]]
 * [[Ominaisuus 6 - Videovalvonta|Ominaisuus 6]]
 * [[Ominaisuus 7 - Aromaterapia (hajusteet)|Ominaisuus 7]]
-* [[Ominaisuus 8 - Verkkopalvelu|Ominaisuus 8]]
+* [[Ominaisuus 8 - Lemmikin lisääminen palveluun|Ominaisuus 8]]
 * [[Ominaisuus 9 - Leikittäjä|Ominaisuus 9]]
 
 
