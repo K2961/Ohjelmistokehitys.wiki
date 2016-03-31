@@ -78,15 +78,15 @@ Ohjelmiston osa-alueita:
 
 ## Tärkeimmät piirteet/ominaisuudet (Features)
 
-* [Ominaisuus 1 - Videopuhelu](https://github.com/K2961/Ohjelmistokehitys/wiki/Ominaisuus-1)
-* [Ominaisuus 2 - Ruokinta](https://github.com/K2961/Ohjelmistokehitys/wiki/Ominaisuus-2)
-* [Ominaisuus 3 - Robottiharja (pesupalvelu)](https://github.com/K2961/Ohjelmistokehitys/wiki/Ominaisuus-3)
-* [Ominaisuus 4 - Ilmastointi](https://github.com/K2961/Ohjelmistokehitys/wiki/Ominaisuus-4)
-* [Ominaisuus 5 - Radio](https://github.com/K2961/Ohjelmistokehitys/wiki/Ominaisuus-5)
-* [Ominaisuus 6 - Videovalvonta](https://github.com/K2961/Ohjelmistokehitys/wiki/Ominaisuus-6)
-* [Ominaisuus 7 - Aromaterapia (hajusteet)](https://github.com/K2961/Ohjelmistokehitys/wiki/Ominaisuus-7)
-* [Ominaisuus 8 - Verkkopalvelu](https://github.com/K2961/Ohjelmistokehitys/wiki/Ominaisuus-8)
-* [Ominaisuus 9 - Leikittäjä](https://github.com/K2961/Ohjelmistokehitys/wiki/Ominaisuus-9)
+* [[Ominaisuus 1 - Videopuhelu|Ominaisuus 1]]
+* [[Ominaisuus 2 - Ruokinta|Ominaisuus 2]]
+* [[Ominaisuus 3 - Robottiharja (pesupalvelu)|Ominaisuus 3]]
+* [[Ominaisuus 4 - Ilmastointi|Ominaisuus 4]]
+* [[Ominaisuus 5 - Radio|Ominaisuus 5]]
+* [[Ominaisuus 6 - Videovalvonta|Ominaisuus 6]]
+* [[Ominaisuus 7 - Aromaterapia (hajusteet)|Ominaisuus 7]]
+* [[Ominaisuus 8 - Verkkopalvelu|Ominaisuus 8]]
+* [[Ominaisuus 9 - Leikittäjä|Ominaisuus 9]]
 
 
 ## Käyttötapaukset
@@ -96,15 +96,15 @@ Ohjelmiston osa-alueita:
 ![](https://www.lucidchart.com/publicSegments/view/e6e5fe78-4ed3-4008-a68b-2852110b3844/image.png)
 
 ### Käyttötapaukset
-* [Käyttötapaus 1.1 - Verkon tietojen syöttö](https://github.com/K2961/Ohjelmistokehitys/wiki/UseCase1.1)
-* [Käyttötapaus 1.2 - Testauksen käynnistys](https://github.com/K2961/Ohjelmistokehitys/wiki/UseCase1.2)
-* [Käyttötapaus 1.3 - Lemmikin lisääminen](https://github.com/K2961/Ohjelmistokehitys/wiki/UseCase1.3)
-* [Käyttötapaus 2.1 - Puhelun muodostaminen](https://github.com/K2961/Ohjelmistokehitys/wiki/UseCase2.1)
-* [Käyttötapaus 2.2 - Puhelu](https://github.com/K2961/Ohjelmistokehitys/wiki/UseCase2.2)
-* [Käyttötapaus 2.3 - Puhelun purkaminen](https://github.com/K2961/Ohjelmistokehitys/wiki/UseCase2.3)
-* [Käyttötapaus 3.1 - Lisälaitteen tunnistaminen](https://github.com/K2961/Ohjelmistokehitys/wiki/UseCase3.1)
-* [Käyttötapaus 3.2 - Lisälaite yhteyden muodostus](https://github.com/K2961/Ohjelmistokehitys/wiki/UseCase3.2)
-* [Käyttötapaus 3.3 - Lisälaitteen käyttäminen](https://github.com/K2961/Ohjelmistokehitys/wiki/UseCase3.3)
+* [[Käyttötapaus 1.1 - Verkon tietojen syöttö|UseCase1.1]]
+* [[Käyttötapaus 1.2 - Testauksen käynnistys|UseCase1.2]]
+* [[Käyttötapaus 1.3 - Lemmikin lisääminen|UseCase1.3]]
+* [[Käyttötapaus 2.1 - Puhelun muodostaminen|UseCase2.1]]
+* [[Käyttötapaus 2.2 - Puhelu|UseCase2.2]]
+* [[Käyttötapaus 2.3 - Puhelun purkaminen|UseCase2.3]]
+* [[Käyttötapaus 3.1 - Lisälaitteen tunnistaminen|UseCase3.1]]
+* [[Käyttötapaus 3.2 - Lisälaite yhteyden muodostus|UseCase3.2]]
+* [[Käyttötapaus 3.3 - Lisälaitteen käyttäminen|UseCase3.3]]
 
 ## Riskit  (Risks)
 
