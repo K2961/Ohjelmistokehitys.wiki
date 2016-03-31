@@ -21,7 +21,8 @@ Oikeudet omistaa PetCapsule OY
 ## Johdatus
 Tämä dokumentti on tuotettu PetCapsule-projektia varten, joka on osa JAMKin Ohjelmistosuunnittelu- ja testaus kurssin suoritusta.
 
-### Lyhyt tuote/palvelukuvaus/asiakastarina
+### Palvelukuvaus
+PetCapsule-palvelu mahdollistaa erillisen PetCapsule-yksikön etäkäytön ja -hallinnan.
 
 ### Tilaaja
 narsuman/PetCapsule OY
