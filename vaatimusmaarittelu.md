@@ -1,5 +1,5 @@
 ## PetCapsule-palvelun/ohjelmiston vaatimusmäärittely
-Dokumentin versionumero 0.1
+Dokumentin versionumero 0.2
 
 ### Materiaalin luokittelu
 Julkinen
@@ -29,7 +29,6 @@ Ryhmä K4
 ## Sidosryhmät (Stakeholders)
 
 ### Asiakasprofiilit (Customer Profiles)
-
 * Asiakas 1, Jarno Purnu, projektimyyjä, Muurame 
 * Asiakas 2, Olga Tammimäki, opiskelija, Petäjävesi 
 * Asiakas 3, Simo Selin, erityisasiantuntija, asuinpaikka tuntematon 
@@ -74,7 +73,6 @@ Ohjelmiston osa-alueita:
 
 
 ## Tärkeimmät piirteet/ominaisuudet (Features)
-
 * [[Ominaisuus 1 - Videopuhelu|Ominaisuus 1]]
 * [[Ominaisuus 2 - Ruokinta|Ominaisuus 2]]
 * [[Ominaisuus 3 - Robottiharja (pesupalvelu)|Ominaisuus 3]]
@@ -87,12 +85,6 @@ Ohjelmiston osa-alueita:
 
 
 ## Käyttötapaukset
-
-
-### Tärkeimmät käyttötapaukset kuvana
-![](https://www.lucidchart.com/publicSegments/view/e6e5fe78-4ed3-4008-a68b-2852110b3844/image.png)
-
-### Käyttötapaukset
 * [[Käyttötapaus 1.1 - Verkon tietojen syöttö|UseCase1.1]]
 * [[Käyttötapaus 1.2 - Testauksen käynnistys|UseCase1.2]]
 * [[Käyttötapaus 1.3 - Lemmikin lisääminen|UseCase1.3]]
@@ -103,23 +95,5 @@ Ohjelmiston osa-alueita:
 * [[Käyttötapaus 3.2 - Lisälaite yhteyden muodostus|UseCase3.2]]
 * [[Käyttötapaus 3.3 - Lisälaitteen käyttäminen|UseCase3.3]]
 
-
-## Riskit  (Risks)
-
-## Yleiset vaatimukset (Functional Requirements)
-
-## Tunnistetut toiminnnalliset vaatimukset (Functional Requirements)
-
-## Tunnistetut laadulliset /ei-toiminnalliset vaatimukset (Non-Functional Requirements)
-
-## Riskiperustainen esi-testaussuunnitelma
-
-### Tunnistetut riskit ja testikohtee
-
-##  Julkaisusuunnitelma ja priorisointi
-
-### Priorisointi 
-
-## Standardit ja lähteet
 
 # Lähteet
