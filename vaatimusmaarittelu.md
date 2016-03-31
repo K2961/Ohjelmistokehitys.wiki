@@ -8,7 +8,15 @@ Julkinen
 Oikeudet omistaa PetCapsule OY
 
 ## Sisältö
-[Johdatus](#johdatus)
+* [Johdatus](#johdatus)
+* [Palvelun/ohjelmiston tunnistetut sidosryhmät ja asiakkaat](#palvelunohjelmiston-tunnistetut-sidosryhmät-ja-asiakkaat)
+* [Sidosryhmät](#sidosryhmät)
+* [Palvelun osa-aluejako](#palvelun-osa-aluejako)
+* [Tärkeimmät asiakaspolut](#tärkeimmät-asiakaspolut)
+* [Tärkeimmät piirteet/ominaisuudet](#tärkeimmät-piirteetominaisuudet)
+* [Käyttötapaukset](#käyttötapaukset)
+* [Testitapaukset](#testitapaukset)
+* [Lähteet](#lähteet)
 
 ## Johdatus
 Tämä dokumentti on tuotettu PetCapsule-projektia varten, joka on osa JAMKin Ohjelmistosuunnittelu- ja testaus kurssin suoritusta.
