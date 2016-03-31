@@ -10,6 +10,7 @@ Oikeudet omistaa PetCapsule OY
 ## Sisältö
 
 ## Johdatus
+Tämä dokumentti on tuotettu PetCapsule-projektia varten, joka on osa JAMKin Ohjelmistosuunnittelu- ja testaus kurssin suoritusta.
 
 ### Lyhyt tuote/palvelukuvaus/asiakastarina
 
