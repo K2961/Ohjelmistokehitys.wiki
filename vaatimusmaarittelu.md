@@ -61,15 +61,9 @@ Ohjelmiston osa-alueita:
 
 
 ## Tärkeimmät asiakaspolut (Customer Journey Maps) valituiden asiakasprofiilien näkökulmasta
-
-### Pet Capsule-häkin käyttöönotto kotona (Mitä askeleita tarvitaan häkin käyttöönottoon kotona)
-![](https://www.lucidchart.com/publicSegments/view/5f57669a-6004-4d08-9c6c-4018d24cc841/image.png)
-
-### Pet Capsule-videopuhelu (Puhelun muodostaminen, puhelu ja purku)
-![](https://www.lucidchart.com/publicSegments/view/ab346f74-2197-4f85-94ff-24d42cbac8f0/image.png)
-
-### Pet Capsule-lisälaitteen ohjaus (Miten tapahtuu lisälaitteen ohjaus)
-![](https://www.lucidchart.com/publicSegments/view/20e9a02c-8803-406f-aac1-0741e1e28170/image.png)
+* [Pet Capsule-häkin käyttöönotto kotona (Mitä askeleita tarvitaan häkin käyttöönottoon kotona)](https://www.lucidchart.com/publicSegments/view/5f57669a-6004-4d08-9c6c-4018d24cc841/image.png)
+* [Pet Capsule-videopuhelu (Puhelun muodostaminen, puhelu ja purku)](https://www.lucidchart.com/publicSegments/view/ab346f74-2197-4f85-94ff-24d42cbac8f0/image.png)
+* [Pet Capsule-lisälaitteen ohjaus (Miten tapahtuu lisälaitteen ohjaus)](https://www.lucidchart.com/publicSegments/view/20e9a02c-8803-406f-aac1-0741e1e28170/image.png)
 
 
 ## Tärkeimmät piirteet/ominaisuudet (Features)
