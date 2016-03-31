@@ -9,19 +9,16 @@ Pet Capsulessa tulee mukana ilmastointi, jotta elukalle voidaan luoda mukavat ol
 
 ### Alustavat käyttäjätarinat (User Storys)
 
-* _Käyttäjänä haluan voida luoda elukalle sopivan ilmaston._
-
-### Käyttöliittymänäkymä/mock
-
-![](https://openclipart.org/image/300px/svg_to_png/178764/1370010418.png&disposition=attachment)
+* _Käyttäjänä haluan, että elukalla on mukava olla oli sää tai paikka mikä hyvänsä._
 
 ### Ominaisuuteen liittyvät toiminnalliset vaatimukset
 
-* Käyttäjä voi valita yksikköjärjestelmän
+* Ominaisuuden voi kytkeä päälle tai pois.
+* Käyttäjä voi valita yksikköjärjestelmän.
 
 ### Ominaisuuteen liittävät ei-toiminnalliset vaatimukset
 
-* Lämpötilan säätö puolen Celsius-asteen tarkkuudella
+* Lämpötilan säätö puolen Celsius-asteen tarkkuudella.
 
 ### Ominaisuuteen liittyvät rajaukset
 
