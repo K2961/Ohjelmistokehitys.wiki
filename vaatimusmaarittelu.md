@@ -8,6 +8,7 @@ Julkinen
 Oikeudet omistaa PetCapsule OY
 
 ## Sisältö
+[Johdatus](#johdatus)
 
 ## Johdatus
 Tämä dokumentti on tuotettu PetCapsule-projektia varten, joka on osa JAMKin Ohjelmistosuunnittelu- ja testaus kurssin suoritusta.
@@ -25,12 +26,12 @@ Ryhmä K4
 
 ### Aikataulu
 
-## Palvelun/ohjelmiston tunnistetut sidosryhmät ja asiakkaat (Stakeholders and customers) 
+## Palvelun/ohjelmiston tunnistetut sidosryhmät ja asiakkaat
 
-## Sidosryhmät (Stakeholders)
+## Sidosryhmät
 * [Sidosryhmäkartta (Stakeholder map)](https://www.lucidchart.com/publicSegments/view/eb3f56dc-54a8-4eeb-8d76-559cacad512e/image.png)
 
-### Asiakasprofiilit (Customer Profiles)
+### Asiakasprofiilit
 * Asiakas 1, Jarno Purnu, projektimyyjä, Muurame 
 * Asiakas 2, Olga Tammimäki, opiskelija, Petäjävesi 
 * Asiakas 3, Simo Selin, erityisasiantuntija, asuinpaikka tuntematon 
@@ -41,7 +42,7 @@ Ryhmä K4
 
 [Asikasprofiilien esittely](https://github.com/JAMK-IT/TT0S0100-software-desing-and-testing/blob/master/esimerkki-asiakasprofiilit.md)
 
-## Palvelun osa-aluejako (Service Domain areas)
+## Palvelun osa-aluejako
 
 Käyttöliittymäversiot:
 
@@ -58,13 +59,13 @@ Ohjelmiston osa-alueita:
 * Laskutus
 
 
-## Tärkeimmät asiakaspolut (Customer Journey Maps) valituiden asiakasprofiilien näkökulmasta
+## Tärkeimmät asiakaspolut
 * [Pet Capsule-häkin käyttöönotto kotona (Mitä askeleita tarvitaan häkin käyttöönottoon kotona)](https://www.lucidchart.com/publicSegments/view/5f57669a-6004-4d08-9c6c-4018d24cc841/image.png)
 * [Pet Capsule-videopuhelu (Puhelun muodostaminen, puhelu ja purku)](https://www.lucidchart.com/publicSegments/view/ab346f74-2197-4f85-94ff-24d42cbac8f0/image.png)
 * [Pet Capsule-lisälaitteen ohjaus (Miten tapahtuu lisälaitteen ohjaus)](https://www.lucidchart.com/publicSegments/view/20e9a02c-8803-406f-aac1-0741e1e28170/image.png)
 
 
-## Tärkeimmät piirteet/ominaisuudet (Features)
+## Tärkeimmät piirteet/ominaisuudet
 * [[Ominaisuus 1 - Videopuhelu|Ominaisuus 1]]
 * [[Ominaisuus 2 - Ruokinta|Ominaisuus 2]]
 * [[Ominaisuus 3 - Robottiharja (pesupalvelu)|Ominaisuus 3]]
