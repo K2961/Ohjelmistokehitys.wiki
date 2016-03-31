@@ -7,14 +7,6 @@
 
 Käyttäjä voi halutessaan laittaa lemmikilleen radion (musiikkia, puhetta jne.) päälle ja pois, joko paikallisesti tai etänä.
 
-### Käyttötapaukset (Use Cases)
-
-Näitä käyttötapauksia voidaan tarvittaessa käyttää hyväksyntätesteinä tai pohjana niille.
-
-* [Use Case 1](link to use case)
-* [Use Case 1](link to use case)
-
-
 ### Alustavat käyttäjätarinat (User Storys)
 
 * _Käyttäjänä haluan tietää sillä hetkellä kuuluvan radiokanavan taajuuden._
