@@ -15,7 +15,6 @@ Näitä käyttötapauksia voidaan tarvittaessa käyttää hyväksyntätesteinä 
 * [[Use Case 2.2 - Puhelu|UseCase2.2]]
 * [[Use Case 2.3 - Puhelun purkaminen|UseCase2.3]]
 
-
 ### Alustavat käyttäjätarinat (User Storys)
 
 * _Käyttäjänä haluan ihailla elukkaa teräväpiirtoisena._
@@ -41,21 +40,9 @@ Näitä käyttötapauksia voidaan tarvittaessa käyttää hyväksyntätesteinä 
 * Nopea yhteyden muodostus (alle 1s)
 * FullHD -kuvanlaatu
 
-### Ominaisuuteen liittyvät rajaukset
-
-* Tervehdysviestin muodon on noudatettava standardia ZZZ123.1
-
-
-### Testauksessa huomioitavaa:
-
-* Käyttäjäpalaute on otettava huomioon mahdollisimman aikaisessa vaiheessa
-* 
-
 ### Testitapaukset
 * [[Testitapaus 1|Testitapaus 1]]
 * [[Testitapaus 4|Testitapaus 4]]
-
-### Aikataulu/Roadmap
 
 
 
