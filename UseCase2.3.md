@@ -24,6 +24,8 @@ Alkuperäinen lähde: wikipedia.org
 * 1 Käyttäjä painaa "Lopeta puhelu" -vaihtoehtoa
 
 ### Poikkeukset
+* P1 Ohjelma ei poistu puhelu-tilasta.
+* P2 Yhteys ei katkea.
 
 ### Lopputulos	
 Puhelu loppuu ja sovellus palaa puhelua edeltävään tilaan.
