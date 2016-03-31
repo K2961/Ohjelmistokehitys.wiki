@@ -28,17 +28,22 @@ Ryhmä K4
 
 ## Palvelun/ohjelmiston tunnistetut sidosryhmät ja asiakkaat
 
+* Yrittäjä A, Franchising-yrittäjä
+* Yrittäjä B, Franchising-yrittäjä(hoitokoti)
+* Viranomainen A, OKM, ELY-keskus, KS-Liitto, Valvira
+* Hakkeri, kiusantekijä 
+
 ## Sidosryhmät
 * [Sidosryhmäkartta (Stakeholder map)](https://www.lucidchart.com/publicSegments/view/eb3f56dc-54a8-4eeb-8d76-559cacad512e/image.png)
 
 ### Asiakasprofiilit
 * Asiakas 1, Jarno Purnu, projektimyyjä, Muurame 
-* Asiakas 2, Olga Tammimäki, opiskelija, Petäjävesi 
-* Asiakas 3, Simo Selin, erityisasiantuntija, asuinpaikka tuntematon 
+* Asiakas 2, Olga Tammimäki, opiskelija, Petäjävesi (Yrittäjä A)
+* Asiakas 3, Simo Selin, erityisasiantuntija, asuinpaikka tuntematon (Viranomainen)
 * Asiakas 4, Matias Moilanen, Duunari, asuinpaikka tuntematon 
-* Asiakas 5, Maija Laatikka, tilapalveluasiantuntija, Jyväskylä 
+* Asiakas 5, Maija Laatikka, tilapalveluasiantuntija, Jyväskylä (Yrittäjä B)
 * Asiakas 6, Eliisa Avanto, eläkeläinen, asuinpaikka tuntematon 
-* Asiakas 7, Mauri "Sad Frog" L****n, opiskelija, asuinpaikka tuntematon 
+* Asiakas 7, Mauri "Sad Frog" L****n, opiskelija, asuinpaikka tuntematon (Hakkeri)
 
 [Asikasprofiilien esittely](https://github.com/JAMK-IT/TT0S0100-software-desing-and-testing/blob/master/esimerkki-asiakasprofiilit.md)
 
