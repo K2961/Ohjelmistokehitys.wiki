@@ -94,4 +94,13 @@ Ohjelmiston osa-alueita:
 * [[Käyttötapaus 3.3 - Lisälaitteen käyttäminen|UseCase3.3]]
 
 
+## Testitapaukset
+* [[Testitapaus 1|Testitapaus 1]]
+* [[Testitapaus 2|Testitapaus 2]]
+* [[Testitapaus 3|Testitapaus 3]]
+* [[Testitapaus 4|Testitapaus 4]]
+* [[Testitapaus 5|Testitapaus 5]]
+* [[Testitapaus 6|Testitapaus 6]]
+
+
 # Lähteet
