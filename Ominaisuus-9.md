@@ -7,15 +7,6 @@
 
 Leikittäjä lisälaite tunnistaa lemmikin turhautuneet ja tylsistyneet eleet. Järjestää lemmikille virikettä heiluttaen lemmikille rakasta lelua tai heittää lelua noudettavaksi.
 
-
-### Käyttötapaukset (Use Cases)
-
-Täitä käyttötapauksia voidaan tarvittaessa käyttää hyväksyntätesteinä tai pohjana niille.
-
-* [Use Case 1](link to use case)
-* [Use Case 1](link to use case)
-
-
 ### Alustavat käyttäjätarinat (User Storys)
 
 * _Käyttäjänä haluan, että lemmikkini saa liikuntaa ja leikkii turvallisesti._
@@ -25,7 +16,6 @@ Täitä käyttötapauksia voidaan tarvittaessa käyttää hyväksyntätesteinä 
 ### Käyttöliittymänäkymä/mock
 
 ![](https://openclipart.org/image/300px/svg_to_png/178764/1370010418.png&disposition=attachment)
-
 
 ### Ominaisuuteen liittyvät toiminnalliset vaatimukset
 
@@ -40,19 +30,9 @@ Täitä käyttötapauksia voidaan tarvittaessa käyttää hyväksyntätesteinä 
 
 ### Ominaisuuteen liittyvät rajaukset
 
-* Tervehdysviestin muodon on noudatettava standardia ZZZ123.1
-
+* ...
 
 ### Testauksessa huomioitavaa:
 
 * Käyttäjäpalaute on otettava huomioon mahdollisimman aikaisessa vaiheessa.
 * Eläinten leikittäminen oltava turvallista.
-
-
-### Aikataulu/Roadmap
-
-
-
-
-
-
