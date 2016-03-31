@@ -19,8 +19,8 @@ Tarkistetaan, että käyttäjä pystyy poistumaan puhelu-tilanteesta.
 ### Linkit
 
   * Vaatimus: [REQID10202]()   
-  * Käyttötapaus: [UC2.3](https://github.com/K2961/Ohjelmistokehitys/wiki/UseCase2.3)
-  * Ominaisuus: [Puhelu](https://github.com/K2961/Ohjelmistokehitys/wiki/Ominaisuus-1)
+  * Käyttötapaus: [[UC2.3|UseCase2.3]]
+  * Ominaisuus: [[Puhelu|Ominaisuus 1]]
 
 ### Alkutilanne (Pre-state): 
 
@@ -32,20 +32,16 @@ Ohjelma on puhelu-tilanteessa.
 2. Tarkista, että yhteys on katkennut
 3. Tarkista, onko ohjelma palannut takaisin puhelua edeltävään valikkoon
 
-
 ### Huomioitava testin aikana
 
-
-
+* ...
 
 ### Testin lopputilanne (End-State)
 
 Ohjelma on palannut takaisin puhelua edeltävään valikkoon.
-
 
 ### Testin "tuomio"/tulos (Pass/Fail Criteria):
 
 PASS Yhteys on purettu ja ohjelman käyttöä voidaan jatkaa
 
 FAIL Yhteys ei purkaudu tai ohjelma jää jumiin
-
