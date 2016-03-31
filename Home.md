@@ -1,1 +1,1 @@
-[Vaatimusmäärittely](https://github.com/K2961/Ohjelmistokehitys/wiki/vaatimusmaarittelu)
+[[Vaatimusmäärittely|vaatimusmaarittelu]]
