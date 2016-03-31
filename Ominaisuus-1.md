@@ -11,9 +11,9 @@ PetCapsulessa tulee vakiona mukana kamera ja näyttö, jotka mahdollistavat vide
 
 Näitä käyttötapauksia voidaan tarvittaessa käyttää hyväksyntätesteinä tai pohjana niille.
 
-* [Use Case 2.1 - Puhelun muodostaminen](https://github.com/K2961/Ohjelmistokehitys/wiki/UseCase2.1)
-* [Use Case 2.2 - Puhelu](https://github.com/K2961/Ohjelmistokehitys/wiki/UseCase2.2)
-* [Use Case 2.3 - Puhelun purkaminen](https://github.com/K2961/Ohjelmistokehitys/wiki/UseCase2.3)
+* [[Use Case 2.1 - Puhelun muodostaminen|UseCase2.1]]
+* [[Use Case 2.2 - Puhelu|UseCase2.2]]
+* [[Use Case 2.3 - Puhelun purkaminen|UseCase2.3]]
 
 
 ### Alustavat käyttäjätarinat (User Storys)
@@ -51,6 +51,9 @@ Näitä käyttötapauksia voidaan tarvittaessa käyttää hyväksyntätesteinä 
 * Käyttäjäpalaute on otettava huomioon mahdollisimman aikaisessa vaiheessa
 * 
 
+### Testitapaukset
+* [[Testitapaus 1|Testitapaus 1]]
+* [[Testitapaus 4|Testitapaus 4]]
 
 ### Aikataulu/Roadmap
 
