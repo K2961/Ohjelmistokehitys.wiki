@@ -18,14 +18,13 @@ Tarkistetaan, että ruokinta laite ei aiheuta lemmikkieläimelle kärsimystä ru
 
 ### Linkit
 
-  * Ominaisuus: [Ominaisuus 2](https://github.com/K2961/Ohjelmistokehitys/wiki/Ominaisuus-2)
+  * Ominaisuus: [[Ominaisuus 2|Ominaisuus 2]]
 
 ### Alkutilanne (Pre-state): 
 
 Palvelu saavutettavissa, Ruokintaluukun nopeusanturit asennettu, Hidastukamerat asennettu, Kirjautumistunnus luotu, Ohjelma asennettu älypuhelimeen, Luukun ohjelmoitu avaamis - ja sulkemismekanismi asennettu.
 
 ### Testiaskeleet (Test Steps)
-
 
 Toista seuraavat testiaskeleet avaamis -ja sulkemisnopeudella 30%, 50%, 80%, 180% 
  1. Avaa PetCapsule ohjelma ja kirjaudu sisään.
