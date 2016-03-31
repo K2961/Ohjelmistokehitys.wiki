@@ -21,7 +21,6 @@ Tallentava videokamera, joka valvoo, että elukalla on kaikki hyvin. Jos kaikki 
 
 ![](https://openclipart.org/image/300px/svg_to_png/178764/1370010418.png&disposition=attachment)
 
-
 ### Ominaisuuteen liittyvät toiminnalliset vaatimukset
 
 * Ominaisuuden voi kytkeä pois käytöstä.
@@ -33,19 +32,8 @@ Tallentava videokamera, joka valvoo, että elukalla on kaikki hyvin. Jos kaikki 
 
 ### Ominaisuuteen liittyvät rajaukset
 
-* Tervehdysviestin muodon on noudatettava standardia ZZZ123.1
-
+* ...
 
 ### Testauksessa huomioitavaa:
 
-* Käyttäjäpalaute on otettava huomioon mahdollisimman aikaisessa vaiheessa
 * 
-
-
-### Aikataulu/Roadmap
-
-
-
-
-
-
