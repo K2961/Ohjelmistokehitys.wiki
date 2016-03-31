@@ -19,7 +19,7 @@ Alkuperäinen lähde: wikipedia.org
 * Lemmikki
 
 ### Esitiedot/ehdot
-* [Puhelu on muodostettu](https://github.com/K2961/Ohjelmistokehitys/wiki/UseCase2.1)
+* [[Puhelu on muodostettu|UseCase2.1]]
 
 ### Käyttötapauksen kuvaus
 * Käyttäjä ja lemmikki tuijottavat toisiaan
