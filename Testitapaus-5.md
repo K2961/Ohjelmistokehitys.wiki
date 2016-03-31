@@ -12,16 +12,13 @@ Käyttäjä saa ilmoituksen, mikäli kanava ei kuulu kunnolla.
 Käyttäjä voi etsiä radiokanavia.
 Käyttäjä voi tallentaa radiokanavia laitteen muistiin.
 
-
 ### Testin tavoite
-
 
 Tarkistetaan, että käyttäjä näkee sillä hetkellä kuuluvan radiokanavan taajuuden ja käyttäjä saa ilmoituksen, mikäli kanava ei kuulu kunnolla. Tarkistetaan, että käyttäjän radiokanavien etsintä onnistuu ja käyttäjä voi tallentaa radiokanavia laitteen muistiin.
 
-
 ### Linkit
 
-  * Ominaisuus: [Ominaisuus 5](https://github.com/K2961/Ohjelmistokehitys/wiki/Ominaisuus-5)
+  * Ominaisuus: [[Ominaisuus 5|Ominaisuus 5]]
 
 ### Alkutilanne (Pre-state): 
 
@@ -38,9 +35,7 @@ Toistetaan 3 päivän ajan 10 hengen testiryhmällä.
  5. Voiko käyttäjä tallentaa radiokanavia laitteen muistiin
  6. Kirjaudutaan ulos ja sammutetaan ohjelma.
 
-
 ### Huomioitava testin aikana
-
 
  * *Huomioi:* Kuuluvuuden ollessa huono laite ilmoittaa siitä käyttäjälle.
  * *Huomioi:* Radiokanava on sama kuin käyttäjän aiemin valitsema ennen laitteen sammuttamista.
