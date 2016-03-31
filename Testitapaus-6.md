@@ -18,7 +18,7 @@ Testataan, että videovalvonnan saa kytkettyä päälle ja pois päältä.
 
 ### Linkit
 
-  * Ominaisuus: [Videovalvonta](https://github.com/K2961/Ohjelmistokehitys/wiki/Ominaisuus-6)
+  * Ominaisuus: [[Videovalvonta|Ominaisuus 6]]
 
 ### Alkutilanne (Pre-state): 
 
