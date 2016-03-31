@@ -1,4 +1,4 @@
-# Ominaisuus Verkkopalvelu
+# Ominaisuus Lemmikin lisääminen palveluun
 
 * Ominaisuuden vastuuhenkilö: karppa1
 * Status (Ehdotus)
