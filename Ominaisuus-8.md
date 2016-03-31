@@ -1,57 +1,36 @@
 # Ominaisuus Verkkopalvelu
 
 * Ominaisuuden vastuuhenkilö: karppa1
-* Status (Ehdotus/Hyväksytty/Hylätty)
+* Status (Ehdotus)
 
 ### Kuvaus
 
-Sed non nisi id ligula interdum mattis. Fusce vel ullamcorper nunc. Nulla pharetra dui ut enim semper semper. Aenean ut leo tortor. Fusce felis nibh, malesuada vitae nibh at, rhoncus feugiat leo. Nam vehicula vitae ligula vitae condimentum. Ut maximus metus nec lorem ultrices elementum.
-
+Käyttäjä voi lisätä uuden lemmikin tiedot palvelun tietokantaan etäyhteyden avulla.
 
 ### Käyttötapaukset (Use Cases)
 
-Näitä käyttötapauksia voidaan tarvittaessa käyttää hyväksyntätesteinä tai pohjana niille.
-
-* [Use Case 1](link to use case)
-* [Use Case 1](link to use case)
-
+* [[UseCase1.3|UseCase1.3]] 
 
 ### Alustavat käyttäjätarinat (User Storys)
 
-* _Käyttäjänä haluan, että lorem ipsum on näkyvillä koko käytön ajan, koska se tuo minulle turvallisen olon_
-* _Ylläpitäjänä haluan, että tervehdysviesti on vaihdettavissa, koska se virkistää työntekoa!_
-#3
+* _Käyttäjänä haluan, että yhteydenotto palveluun kestää alle sekunnin._
+* _Käyttäjänä haluan, että järjestelmä näyttää minulle vahvistuksen tapahtuman onnistumisesta, kun lisään uuden lemmikin tiedot palveluun._
+* _Käyttäjänä haluan, että uuden lemmikin lisäämisen jälkeen järjestelmä näyttää minulle listan kaikista lemmikeistäni, jotka olen lisännyt palveluun._
 
 ### Käyttöliittymänäkymä/mock
 
 ![](https://openclipart.org/image/300px/svg_to_png/178764/1370010418.png&disposition=attachment)
 
-
 ### Ominaisuuteen liittyvät toiminnalliset vaatimukset
 
-* Käyttäjä näkee jatkuvasti ruudulla "Lorem Ipsum"-viestin
-* Tervehdysviesti on pääkäyttäjän muokattavissa
-
-### Ominaisuuteen liittävät ei-toiminnalliset vaatimukset
-
-* Uuden tervehdysviestin generointi saa kestää < 0.5 s
-* 
+* Yhteys palveluun on avauduttava alle sekunnissa
+* Järjestelmä tarkistaa ennen uuden lemmikin tietojen lisäämistä, onko asiakas lisännyt lemmikin tiedot jo aikaisemmin palveluun 
+* Uuden lemmikin tietojen lisäämisen jälkeen, järjestelmä hakee tietokannasta asiakkaan kaikkien lemmikkien tiedot ja listaa ne asikkaan nähtäville 
 
 ### Ominaisuuteen liittyvät rajaukset
 
-* Tervehdysviestin muodon on noudatettava standardia ZZZ123.1
-
+* Yhteyden muodostamisen nopeus riippuu asiakkaan yhteyden nopeudesta
 
 ### Testauksessa huomioitavaa:
 
 * Käyttäjäpalaute on otettava huomioon mahdollisimman aikaisessa vaiheessa
-* 
-
-
-### Aikataulu/Roadmap
-
-
-
-
-
-
