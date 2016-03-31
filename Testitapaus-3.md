@@ -18,7 +18,7 @@ Testataan, että harja toimii ilman vettä ja veden kanssa.
 
 ### Linkit
 
-  * Ominaisuus: [Robottiharja](https://github.com/K2961/Ohjelmistokehitys/wiki/Ominaisuus-3)
+  * Ominaisuus: [[Robottiharja|Ominaisuus 3]]
 
 ### Alkutilanne (Pre-state): 
 
