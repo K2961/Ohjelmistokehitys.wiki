@@ -12,10 +12,6 @@ Aromaterapia lisälaite tuo lemmikin elämään turvaa tutulla omistajan hajuved
 * _Käyttäjänä haluan, että lemmikkini haistaa käyttämäni hajuveden nukkuessaan ja tuntee olonsa turvalliseksi ajatellen minun olevan kotona_
 * _Käyttäjänä haluan, että lemmikki voi tuoksujen avulla kuvitella olevansa ulkona sisätiloista_
 
-### Käyttöliittymänäkymä/mock
-
-![](https://openclipart.org/image/300px/svg_to_png/178764/1370010418.png&disposition=attachment)
-
 ### Ominaisuuteen liittyvät toiminnalliset vaatimukset
 
 * Hajuste on käyttäjän valittavissa.
