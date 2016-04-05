@@ -13,10 +13,6 @@ PetCapsule -yksikköön liitettävä robottiharja. Robottiharjan harjausnopeutta
 * _Käyttäjänä toivon, että kovasti hilseilevää lemmikkiä pestään sopivan lämpimällä vedellä sekä harjataan hoitoshamppoolla._
 * _Käyttäjänä haluan, että lemmikkiäni harjataan kovempaa, jotta kaikki irtokarvat lähtisivät, että kalliit mattoni olisivat puhtaampia._
 
-### Käyttöliittymänäkymä/mock
-
-![](https://openclipart.org/image/300px/svg_to_png/178764/1370010418.png&disposition=attachment)
-
 ### Ominaisuuteen liittyvät toiminnalliset vaatimukset
 
 * Säädettävä voimakkuus, eläin ei saa kärsiä.
