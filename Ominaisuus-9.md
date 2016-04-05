@@ -13,10 +13,6 @@ Leikittäjä lisälaite tunnistaa lemmikin turhautuneet ja tylsistyneet eleet. J
 * _Käyttäjänä haluan, että lemmikilläni ei ole tylsää yksin kotona._
 * _Käyttäjänä haluan, että lemmikkiä leikitetään hänen lempi lelullaan._
 
-### Käyttöliittymänäkymä/mock
-
-![](https://openclipart.org/image/300px/svg_to_png/178764/1370010418.png&disposition=attachment)
-
 ### Ominaisuuteen liittyvät toiminnalliset vaatimukset
 
 * Käyttäjä voi leikittää lemmikkiä silloin kun haluaa.
