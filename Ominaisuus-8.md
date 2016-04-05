@@ -17,10 +17,6 @@ Käyttäjä voi lisätä uuden lemmikin tiedot palvelun tietokantaan etäyhteyde
 * _Käyttäjänä haluan, että järjestelmä näyttää minulle vahvistuksen tapahtuman onnistumisesta, kun lisään uuden lemmikin tiedot palveluun._
 * _Käyttäjänä haluan, että uuden lemmikin lisäämisen jälkeen järjestelmä näyttää minulle listan kaikista lemmikeistäni, jotka olen lisännyt palveluun._
 
-### Käyttöliittymänäkymä/mock
-
-![](https://openclipart.org/image/300px/svg_to_png/178764/1370010418.png&disposition=attachment)
-
 ### Ominaisuuteen liittyvät toiminnalliset vaatimukset
 
 * Yhteys palveluun on avauduttava alle sekunnissa
