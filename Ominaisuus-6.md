@@ -7,19 +7,10 @@
 
 Tallentava videokamera, joka valvoo, että elukalla on kaikki hyvin. Jos kaikki ei ole hyvin niin kapseli lähettää viestiä käyttäjälle. Ominaisuuden voi kytkeä pois käytöstä jos haluaa antaa elukalle yksityisyyttä.
 
-
-### Käyttötapaukset (Use Cases)
-
-* ...
-
 ### Alustavat käyttäjätarinat (User Storys)
 
 * Käyttäjänä haluan saada ilmoituksen kun Elukka on lähtenyt liikkeelle.
 * Käyttäjänä haluan, ettei laite turhaan kuluta virtaa tai kaistanleveyttä.
-
-### Käyttöliittymänäkymä/mock
-
-![](https://openclipart.org/image/300px/svg_to_png/178764/1370010418.png&disposition=attachment)
 
 ### Ominaisuuteen liittyvät toiminnalliset vaatimukset
 
