@@ -18,7 +18,6 @@ Tarkistetaan, että käyttäjä pystyy poistumaan puhelu-tilanteesta.
 
 ### Linkit
 
-  * Vaatimus: [REQID10202]()   
   * Käyttötapaus: [[UC2.3|UseCase2.3]]
   * Ominaisuus: [[Puhelu|Ominaisuus 1]]
 
