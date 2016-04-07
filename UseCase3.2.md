@@ -6,7 +6,7 @@
 
 ## Kuva
 
-![](https://raw.githubusercontent.com/K2961/Ohjelmistokehitys/master/Lis%C3%A4laitteeseen%20yhdist%C3%A4minen.png)
+![](https://raw.githubusercontent.com/K2961/Ohjelmistokehitys/master/Lis%C3%A4laitteen%20hallinta%20UseCase.png)
 
 ###Laatija	K2961
 
