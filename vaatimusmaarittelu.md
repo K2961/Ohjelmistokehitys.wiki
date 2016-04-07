@@ -33,8 +33,6 @@ Ryhmä K4
 * [karppa1](https://github.com/karppa1)
 * [VilRan](https://github.com/VilRan)
 
-### Aikataulu
-
 ## Palvelun/ohjelmiston tunnistetut sidosryhmät ja asiakkaat
 
 * Yrittäjä A, Franchising-yrittäjä
@@ -46,15 +44,13 @@ Ryhmä K4
 * [Sidosryhmäkartta (Stakeholder map)](https://www.lucidchart.com/publicSegments/view/eb3f56dc-54a8-4eeb-8d76-559cacad512e/image.png)
 
 ### Asiakasprofiilit
-* Asiakas 1, Jarno Purnu, projektimyyjä, Muurame 
-* Asiakas 2, Olga Tammimäki, opiskelija, Petäjävesi (Yrittäjä A)
-* Asiakas 3, Simo Selin, erityisasiantuntija, asuinpaikka tuntematon (Viranomainen)
-* Asiakas 4, Matias Moilanen, Duunari, asuinpaikka tuntematon 
-* Asiakas 5, Maija Laatikka, tilapalveluasiantuntija, Jyväskylä (Yrittäjä B)
-* Asiakas 6, Eliisa Avanto, eläkeläinen, asuinpaikka tuntematon 
-* Asiakas 7, Mauri "Sad Frog" L****n, opiskelija, asuinpaikka tuntematon (Hakkeri)
-
-[Asikasprofiilien esittely](https://github.com/JAMK-IT/TT0S0100-software-desing-and-testing/blob/master/esimerkki-asiakasprofiilit.md)
+* [[Asiakas 1|Asiakas 1]], Jarno Purnu, projektimyyjä, Muurame 
+* [[Asiakas 2|Asiakas 2]], Olga Tammimäki, opiskelija, Petäjävesi (Yrittäjä A)
+* [[Asiakas 3|Asiakas 3]], Simo Selin, erityisasiantuntija, asuinpaikka tuntematon (Viranomainen)
+* [[Asiakas 4|Asiakas 4]], Matias Moilanen, Duunari, asuinpaikka tuntematon 
+* [[Asiakas 5|Asiakas 5]], Maija Laatikka, tilapalveluasiantuntija, Jyväskylä (Yrittäjä B)
+* [[Asiakas 6|Asiakas 6]], Eliisa Avanto, eläkeläinen, asuinpaikka tuntematon 
+* [[Asiakas 7|Asiakas 7]], Mauri "Sad Frog" L****n, opiskelija, asuinpaikka tuntematon (Hakkeri)
 
 ## Palvelun osa-aluejako
 
