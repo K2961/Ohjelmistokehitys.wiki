@@ -18,7 +18,7 @@ Estää kärsimättömän käyttäjän raivostuminen puhelun muodostamisen aikan
 
 ### Linkit
 
-  * Vaatimus: [REQID10202]()   
+  * Vaatimus: [[REQID10202|Ominaisuus-1#ominaisuuteen-liittävät-ei-toiminnalliset-vaatimukset]]   
   * Käyttötapaus: [[UC2.1|UseCase2.1]]
   * Ominaisuus: [[Videopuhelu|Ominaisuus 1]]
 
