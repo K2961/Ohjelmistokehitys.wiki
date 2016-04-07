@@ -16,4 +16,4 @@ Arvo: Sijoittuu arvokeskiöön
 Pet Capsule-hoitokotiyrittäjä ?
 
 ### Välineet ja vehkeet:
-Käymisastia ja Cowboyhattu.
+Käymisastia ja cowboy hattu.
