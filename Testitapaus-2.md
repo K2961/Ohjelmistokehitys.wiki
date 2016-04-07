@@ -1,7 +1,7 @@
-### Testitapaus ID  : Testitapaus 2
+### Testitapaus ID  : TCID1234
 
   * Testitapauksen suunnittelija: K2961
-  * Testitapauksen hyväksyjä: Tarhytti
+  * Testitapauksen hyväksyjä:
   * Luontipvm : 24.03.2016
 
 ### Päivityshistoria
