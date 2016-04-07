@@ -4,7 +4,6 @@ Videopuhelu käyttäjän ja lemmikin välillä.
 
 ## Kuva
 ![](https://www.lucidchart.com/publicSegments/view/e6e5fe78-4ed3-4008-a68b-2852110b3844/image.png)
-![](https://upload.wikimedia.org/wikipedia/commons/thumb/9/9d/Edit_an_article.svg/261px-Edit_an_article.svg.png)
 
 Alkuperäinen lähde: wikipedia.org
 
