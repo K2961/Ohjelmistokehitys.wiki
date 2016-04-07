@@ -37,8 +37,6 @@ Käyttäjä voi määritellä lemmikin ruokinnan tapahtuvan automaattisesti halu
 * Käyttäjäpalaute on otettava huomioon mahdollisimman aikaisessa vaiheessa
 
 
-### Aikataulu/Roadmap
-
 
 
 
