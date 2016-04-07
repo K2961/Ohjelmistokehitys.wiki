@@ -4,7 +4,7 @@ Yleiskuvaus	Kuvataan lyhyesti mikä on käyttötapauksen tarkoitus/ tehtävä.
 Esim. Käyttäjä lisää, muuttaa tai poistaa tietoja
 
 ## Kuva
-
+![](https://www.lucidchart.com/publicSegments/view/e6e5fe78-4ed3-4008-a68b-2852110b3844/image.png)
 ![](https://www.lucidchart.com/publicSegments/view/54f6f4d5-f550-4cc9-9a8c-a0704ad88056/image.png)
 
 ###Laatija	VilRan.
